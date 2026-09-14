@@ -1,0 +1,6 @@
+<?
+
+$MESS["IBLOCK_PROP_PARAGRAF_DESCRIPTION_TITLE"] = "Заголовок параграфа";
+$MESS["IBLOCK_PROP_PARAGRAF_DESCRIPTION_LABEL"] = "Заголовок параграфа";
+$MESS["IBLOCK_PROP_PARAGRAF_CONTENT_TITLE"] = "Контент параграфа";
+?>

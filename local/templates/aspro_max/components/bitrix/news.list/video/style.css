@@ -1,0 +1,27 @@
+.all_video {
+  display: flex;
+  flex-wrap: wrap;
+  margin: 0 -20px;
+}
+.all_video .video{
+  width: calc(100% / 2 - 40px);
+  margin: 20px;
+}
+.all_video .title {
+  padding: 0 0 10px;
+  font-size: 18px;
+  font-weight: 600;
+  min-height: 60px;
+  display: flex;
+  align-items: end;
+}
+.all_video iframe {
+  width: 100%;
+}
+@media (max-width: 768px)  {
+  .all_video .video {
+    width: 100%;
+    margin: 20px 0;
+    padding: 0 20px;
+  }
+}

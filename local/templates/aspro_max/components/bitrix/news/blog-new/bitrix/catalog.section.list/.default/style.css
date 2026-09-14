@@ -1,0 +1,19 @@
+.blog-sections {
+	padding: 2rem;
+	border-radius: 20px;
+	background-color: #ffffff;
+}
+.blog-sections-title {
+	margin-bottom: 1rem;
+}
+.blog-sections-item {
+	margin: 0.5rem 0;
+}
+
+
+.blog-sections-item.selected {
+	font-weight: bold;
+}
+.blog-sections-item.selected a {
+	color: var(--color-black);
+}

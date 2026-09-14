@@ -1,0 +1,25 @@
+.map-columns.main{
+	width: 100%;
+}
+
+.map-columns li{
+	margin: 0;
+}
+
+.map-columns ul:not([id*="bx_"]) > li:before{
+	content: none;
+}
+
+.map-columns li a{
+	color: #333;
+}
+
+.map-columns li a:hover{
+	color: #257de3;
+}
+
+.map-columns .map-level-0{
+	display: flex;
+	flex-direction: column;
+	gap: 8px;
+}

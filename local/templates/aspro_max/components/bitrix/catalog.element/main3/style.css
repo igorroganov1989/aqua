@@ -1,0 +1,12 @@
+.brothers-goord-block {}
+.brothers-goord-block-title {
+    font-weight: 400;
+}
+.brothers-goord-block select {
+    max-width: 300px;
+    padding: 1rem;
+    margin-top: 0.5rem;
+}
+.brothers-goord-block select>option {
+    padding: 0.5rem;
+}

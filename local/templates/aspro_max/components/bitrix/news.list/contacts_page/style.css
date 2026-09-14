@@ -1,0 +1,8 @@
+.alt-contact-item-wrap {
+    padding-bottom: 20px;
+}
+@media (max-width: 991px) {
+    .wrapper_inner_half.shop-detail1 .alt-contact-item-wrap .contacts_map .bx-yandex-view-layout, .wrapper_inner_half.shop-detail1 .alt-contact-item-wrap .right_block_store {
+        position: relative;
+    }
+}

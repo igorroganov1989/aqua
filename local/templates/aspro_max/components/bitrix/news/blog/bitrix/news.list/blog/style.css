@@ -1,0 +1,109 @@
+.blog-list {}
+
+.blog-list .post-item {
+	margin: 0 0 2rem;
+	padding: 2rem;
+	background-color: #ffffff;
+	border-radius: 20px;
+}
+.blog-list .post-item-row {
+	display: flex;
+	gap: 2rem;
+
+}
+.blog-list .post-item-row .image-col {
+	width: 50%;
+}
+.blog-list .post-item-row .info-col {
+	width: 50%;
+}
+
+.blog-list .post-item .post-img {
+	width: 100%;
+	height: auto;
+}
+
+.blog-list .post-item .post-title {
+	font-size: 1.6rem;
+	margin-bottom: 1rem;
+	font-weight: 600;
+}
+
+/* .blog-list .post-item .post-date-row {
+	margin-bottom: 1rem;
+} */
+
+/* .blog-list .post-item .post-item-date {
+	color: #6c6c6c;
+	font-size: 0.9rem;
+} */
+
+/* .blog-list .post-item .post-item-date::before {
+	content: "";
+	display: inline-block;
+	background-image: url(images/icon-calendar.svg);
+	background-repeat: no-repeat;
+	background-position: center center;
+	background-size: contain;
+	width: 1em;
+	height: 1em;
+	position: relative;
+	margin-right: 0.5em;
+	top: 1px;
+} */
+
+.shows-block-cont {
+	display: flex;
+	gap: 1rem;
+	justify-content: start;
+	align-items: center;
+	margin-bottom: 1rem;
+}
+.post-indicator {
+	display: flex;
+	align-items: center;
+	gap: 0.5rem;
+	background-color: #eeeeee;
+	padding: 0.1rem 0.5rem;
+	border-radius: 0.25rem;
+}
+
+.post-indicator img {
+	width: 1rem;
+	height: 1rem;
+}
+
+@media (max-width: 1200px) {
+	
+	.blog-list .post-item-row {
+		gap: 1rem;
+	}
+	.blog-list .post-item-row .image-col {
+		width: 40%;
+	}
+	.blog-list .post-item-row .info-col {
+		width: 60%;
+	}
+}
+
+@media (max-width: 992px) {
+	.blog-list .post-item {
+		margin: 0 0 1rem;
+	}
+}
+
+@media (max-width: 576px) {
+	
+	.blog-list .post-item-row {
+		flex-direction: column;
+	}
+	.blog-list .post-item-row .image-col {
+		width: 100%;
+	}
+	.blog-list .post-item-row .info-col {
+		width: 100%;
+	}
+	.blog-list .post-item .post-title {
+		font-size: 1.4rem;
+	}
+}

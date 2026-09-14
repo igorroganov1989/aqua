@@ -1,0 +1,5628 @@
+{
+  "meta": {
+    "type": "Clear liquids",
+    "source": "https://aquaterra.pro/catalog/nasosy-i-nasosnye-stantsii/konsolnye-centrobezhnye-nasosy/",
+    "estimated_curves": true,
+    "units": {
+      "q": "m³/h",
+      "h": "m",
+      "power": "kW",
+      "npshr": "m"
+    }
+  },
+  "filters": {
+    "brands": [
+      "Caprari",
+      "Cornell",
+      "Rovatti",
+      "V-Pump",
+      "Под заказ гнн (Китай)"
+    ],
+    "dn_values": [
+      100,
+      125,
+      150,
+      200,
+      250
+    ],
+    "rpm_values": [
+      1450,
+      2229,
+      2900
+    ]
+  },
+  "pumps": [
+    {
+      "id": "781084",
+      "model": "Caprari MEC-AG4/125A",
+      "size": "MEC-AG4/125A",
+      "article": "781084",
+      "type": "Clear liquids",
+      "curve": "Расчётная",
+      "rpm": 1450,
+      "rpm_estimated": true,
+      "dia": null,
+      "flange": "150х125",
+      "motor": "26 kW",
+      "brand": "Caprari",
+      "dn_in": 150.0,
+      "power_max": 26.0,
+      "in_stock": false,
+      "q_min": 90.0,
+      "q_max": 360.0,
+      "h_min": 43.0,
+      "h_max": 88.0,
+      "selectable": true,
+      "estimated": true,
+      "head_estimated_from_power": false,
+      "source": "https://aquaterra.pro/catalog/nasosy-i-nasosnye-stantsii/konsolnye-centrobezhnye-nasosy/nasos-caprari-mec-ag4-125a/",
+      "wheel_type": "Одноступенчатый",
+      "curves_by_rpm": {},
+      "operating_zone": [
+        [
+          90.0,
+          43.0
+        ],
+        [
+          360.0,
+          43.0
+        ],
+        [
+          360.0,
+          88.0
+        ],
+        [
+          90.0,
+          88.0
+        ]
+      ],
+      "min_flow_q": 90.0,
+      "approximation": {
+        "design_q": 360.0,
+        "design_h": 43.0,
+        "base_rpm": 1450,
+        "rpm_values": [
+          1450
+        ],
+        "shutoff_head": 91.0,
+        "curve_q_max": 414.0,
+        "bep_q": 225.0,
+        "bep_eff": 75,
+        "npshr_base": 2,
+        "npshr_at_design": 7
+      },
+      "chart": {
+        "style": "simple",
+        "x_max": 500,
+        "h_max": 120,
+        "npshr_max": 15
+      }
+    },
+    {
+      "id": "aquaterra-2",
+      "model": "Caprari MEC-AG5/100A",
+      "size": "MEC-AG5/100A",
+      "article": "",
+      "type": "Clear liquids",
+      "curve": "Расчётная",
+      "rpm": 2900,
+      "rpm_estimated": true,
+      "dia": null,
+      "flange": "125х100",
+      "motor": "25 kW",
+      "brand": "Caprari",
+      "dn_in": 125.0,
+      "power_max": 25.0,
+      "in_stock": false,
+      "q_min": 90.0,
+      "q_max": 216.0,
+      "h_min": 37.0,
+      "h_max": 88.0,
+      "selectable": true,
+      "estimated": true,
+      "head_estimated_from_power": false,
+      "source": "https://aquaterra.pro/catalog/nasosy-i-nasosnye-stantsii/konsolnye-centrobezhnye-nasosy/nasos-caprari-mec-ag5-100a/",
+      "wheel_type": "Одноступенчатый",
+      "curves_by_rpm": {},
+      "operating_zone": [
+        [
+          90.0,
+          37.0
+        ],
+        [
+          216.0,
+          37.0
+        ],
+        [
+          216.0,
+          88.0
+        ],
+        [
+          90.0,
+          88.0
+        ]
+      ],
+      "min_flow_q": 90.0,
+      "approximation": {
+        "design_q": 216.0,
+        "design_h": 37.0,
+        "base_rpm": 2900,
+        "rpm_values": [
+          2900
+        ],
+        "shutoff_head": 98.71,
+        "curve_q_max": 248.4,
+        "bep_q": 153.0,
+        "bep_eff": 75,
+        "npshr_base": 2,
+        "npshr_at_design": 7
+      },
+      "chart": {
+        "style": "simple",
+        "x_max": 300,
+        "h_max": 120,
+        "npshr_max": 15
+      }
+    },
+    {
+      "id": "aquaterra-3",
+      "model": "Caprari MEC-MG100HT/2B",
+      "size": "MEC-MG100HT/2B",
+      "article": "",
+      "type": "Clear liquids",
+      "curve": "Расчётная",
+      "rpm": 2900,
+      "rpm_estimated": true,
+      "dia": null,
+      "flange": "125х100",
+      "motor": "30 kW",
+      "brand": "Caprari",
+      "dn_in": 125.0,
+      "power_max": 30.0,
+      "in_stock": true,
+      "q_min": 72.0,
+      "q_max": 252.0,
+      "h_min": 63.0,
+      "h_max": 133.0,
+      "selectable": true,
+      "estimated": true,
+      "head_estimated_from_power": false,
+      "source": "https://aquaterra.pro/catalog/nasosy-i-nasosnye-stantsii/konsolnye-centrobezhnye-nasosy/nasos-caprari-mec-mg100ht-2b/",
+      "wheel_type": "Двухступенчатый",
+      "curves_by_rpm": {},
+      "operating_zone": [
+        [
+          72.0,
+          63.0
+        ],
+        [
+          252.0,
+          63.0
+        ],
+        [
+          252.0,
+          133.0
+        ],
+        [
+          72.0,
+          133.0
+        ]
+      ],
+      "min_flow_q": 72.0,
+      "approximation": {
+        "design_q": 252.0,
+        "design_h": 63.0,
+        "base_rpm": 2900,
+        "rpm_values": [
+          2900
+        ],
+        "shutoff_head": 139.22,
+        "curve_q_max": 289.8,
+        "bep_q": 162.0,
+        "bep_eff": 75,
+        "npshr_base": 2,
+        "npshr_at_design": 7
+      },
+      "chart": {
+        "style": "simple",
+        "x_max": 400,
+        "h_max": 160,
+        "npshr_max": 15
+      }
+    },
+    {
+      "id": "aquaterra-4",
+      "model": "Caprari MEC-MG100HT/2C",
+      "size": "MEC-MG100HT/2C",
+      "article": "",
+      "type": "Clear liquids",
+      "curve": "Расчётная",
+      "rpm": 2900,
+      "rpm_estimated": true,
+      "dia": null,
+      "flange": "125х100",
+      "motor": "92 kW",
+      "brand": "Caprari",
+      "dn_in": 125.0,
+      "power_max": 92.0,
+      "in_stock": false,
+      "q_min": 87.0,
+      "q_max": 265.0,
+      "h_min": 56.0,
+      "h_max": 124.0,
+      "selectable": true,
+      "estimated": true,
+      "head_estimated_from_power": false,
+      "source": "https://aquaterra.pro/catalog/nasosy-i-nasosnye-stantsii/konsolnye-centrobezhnye-nasosy/nasos-caprari-mec-mg100ht-2c/",
+      "wheel_type": "Двухступенчатый",
+      "curves_by_rpm": {},
+      "operating_zone": [
+        [
+          87.0,
+          56.0
+        ],
+        [
+          265.0,
+          56.0
+        ],
+        [
+          265.0,
+          124.0
+        ],
+        [
+          87.0,
+          124.0
+        ]
+      ],
+      "min_flow_q": 87.0,
+      "approximation": {
+        "design_q": 265.0,
+        "design_h": 56.0,
+        "base_rpm": 2900,
+        "rpm_values": [
+          2900
+        ],
+        "shutoff_head": 132.21,
+        "curve_q_max": 304.75,
+        "bep_q": 176.0,
+        "bep_eff": 74.0,
+        "npshr_base": 2,
+        "npshr_at_design": 7
+      },
+      "chart": {
+        "style": "simple",
+        "x_max": 400,
+        "h_max": 160,
+        "npshr_max": 15
+      }
+    },
+    {
+      "id": "781074",
+      "model": "Caprari MEC-MG100HT/2А",
+      "size": "MEC-MG100HT/2А",
+      "article": "781074",
+      "type": "Clear liquids",
+      "curve": "Расчётная",
+      "rpm": 2900,
+      "rpm_estimated": true,
+      "dia": null,
+      "flange": "125х100",
+      "motor": "33 kW",
+      "brand": "Caprari",
+      "dn_in": 125.0,
+      "power_max": 33.0,
+      "in_stock": true,
+      "q_min": 72.0,
+      "q_max": 254.0,
+      "h_min": 71.0,
+      "h_max": 142.0,
+      "selectable": true,
+      "estimated": true,
+      "head_estimated_from_power": false,
+      "source": "https://aquaterra.pro/catalog/nasosy-i-nasosnye-stantsii/konsolnye-centrobezhnye-nasosy/nasos-caprari-mec-mg100ht-2a/",
+      "wheel_type": "Двухступенчатый",
+      "curves_by_rpm": {},
+      "operating_zone": [
+        [
+          72.0,
+          71.0
+        ],
+        [
+          254.0,
+          71.0
+        ],
+        [
+          254.0,
+          142.0
+        ],
+        [
+          72.0,
+          142.0
+        ]
+      ],
+      "min_flow_q": 72.0,
+      "approximation": {
+        "design_q": 254.0,
+        "design_h": 71.0,
+        "base_rpm": 2900,
+        "rpm_values": [
+          2900
+        ],
+        "shutoff_head": 148.2,
+        "curve_q_max": 292.1,
+        "bep_q": 163.0,
+        "bep_eff": 75,
+        "npshr_base": 2,
+        "npshr_at_design": 7
+      },
+      "chart": {
+        "style": "simple",
+        "x_max": 400,
+        "h_max": 180,
+        "npshr_max": 15
+      }
+    },
+    {
+      "id": "781073",
+      "model": "Caprari MEC-MG125HT/2А",
+      "size": "MEC-MG125HT/2А",
+      "article": "781073",
+      "type": "Clear liquids",
+      "curve": "Расчётная",
+      "rpm": 1450,
+      "rpm_estimated": true,
+      "dia": null,
+      "flange": "150х125",
+      "motor": "48 kW",
+      "brand": "Caprari",
+      "dn_in": 150.0,
+      "power_max": 48.0,
+      "in_stock": true,
+      "q_min": 90.0,
+      "q_max": 324.0,
+      "h_min": 62.0,
+      "h_max": 131.0,
+      "selectable": true,
+      "estimated": true,
+      "head_estimated_from_power": false,
+      "source": "https://aquaterra.pro/catalog/nasosy-i-nasosnye-stantsii/konsolnye-centrobezhnye-nasosy/nasos-caprari-mec-mg125ht-2a/",
+      "wheel_type": "Двухступенчатый",
+      "curves_by_rpm": {},
+      "operating_zone": [
+        [
+          90.0,
+          62.0
+        ],
+        [
+          324.0,
+          62.0
+        ],
+        [
+          324.0,
+          131.0
+        ],
+        [
+          90.0,
+          131.0
+        ]
+      ],
+      "min_flow_q": 90.0,
+      "approximation": {
+        "design_q": 324.0,
+        "design_h": 62.0,
+        "base_rpm": 1450,
+        "rpm_values": [
+          1450
+        ],
+        "shutoff_head": 136.77,
+        "curve_q_max": 372.6,
+        "bep_q": 207.0,
+        "bep_eff": 75,
+        "npshr_base": 2,
+        "npshr_at_design": 7
+      },
+      "chart": {
+        "style": "simple",
+        "x_max": 400,
+        "h_max": 160,
+        "npshr_max": 15
+      }
+    },
+    {
+      "id": "781070",
+      "model": "Caprari MEC-MG80-4/3A",
+      "size": "MEC-MG80-4/3A",
+      "article": "781070",
+      "type": "Clear liquids",
+      "curve": "Расчётная",
+      "rpm": 2900,
+      "rpm_estimated": true,
+      "dia": null,
+      "flange": "100х80",
+      "motor": "52 kW",
+      "brand": "Caprari",
+      "dn_in": 100.0,
+      "power_max": 52.0,
+      "in_stock": true,
+      "q_min": 50.0,
+      "q_max": 144.0,
+      "h_min": 58.0,
+      "h_max": 135.0,
+      "selectable": true,
+      "estimated": true,
+      "head_estimated_from_power": false,
+      "source": "https://aquaterra.pro/catalog/nasosy-i-nasosnye-stantsii/konsolnye-centrobezhnye-nasosy/nasos-caprari-mec-mg80-4-3a/",
+      "wheel_type": "Многоступенчатый",
+      "curves_by_rpm": {},
+      "operating_zone": [
+        [
+          50.0,
+          58.0
+        ],
+        [
+          144.0,
+          58.0
+        ],
+        [
+          144.0,
+          135.0
+        ],
+        [
+          50.0,
+          135.0
+        ]
+      ],
+      "min_flow_q": 50.0,
+      "approximation": {
+        "design_q": 144.0,
+        "design_h": 58.0,
+        "base_rpm": 2900,
+        "rpm_values": [
+          2900
+        ],
+        "shutoff_head": 145.56,
+        "curve_q_max": 165.6,
+        "bep_q": 97.0,
+        "bep_eff": 75.0,
+        "npshr_base": 2,
+        "npshr_at_design": 7
+      },
+      "chart": {
+        "style": "simple",
+        "x_max": 200,
+        "h_max": 180,
+        "npshr_max": 15
+      }
+    },
+    {
+      "id": "aquaterra-8",
+      "model": "Caprari MEC-MR125/2A",
+      "size": "MEC-MR125/2A",
+      "article": "",
+      "type": "Clear liquids",
+      "curve": "Расчётная",
+      "rpm": 2900,
+      "rpm_estimated": true,
+      "dia": null,
+      "flange": "150х125",
+      "motor": "45 kW",
+      "brand": "Caprari",
+      "dn_in": 150.0,
+      "power_max": 45.0,
+      "in_stock": true,
+      "q_min": 144.0,
+      "q_max": 288.0,
+      "h_min": 50.0,
+      "h_max": 142.0,
+      "selectable": true,
+      "estimated": true,
+      "head_estimated_from_power": false,
+      "source": "https://aquaterra.pro/catalog/nasosy-i-nasosnye-stantsii/konsolnye-centrobezhnye-nasosy/nasos-caprari-mec-mr125-2a/",
+      "wheel_type": "Двухступенчатый",
+      "curves_by_rpm": {},
+      "operating_zone": [
+        [
+          144.0,
+          50.0
+        ],
+        [
+          288.0,
+          50.0
+        ],
+        [
+          288.0,
+          142.0
+        ],
+        [
+          144.0,
+          142.0
+        ]
+      ],
+      "min_flow_q": 144.0,
+      "approximation": {
+        "design_q": 288.0,
+        "design_h": 50.0,
+        "base_rpm": 2900,
+        "rpm_values": [
+          2900
+        ],
+        "shutoff_head": 172.67,
+        "curve_q_max": 331.2,
+        "bep_q": 216.0,
+        "bep_eff": 75,
+        "npshr_base": 2,
+        "npshr_at_design": 7
+      },
+      "chart": {
+        "style": "simple",
+        "x_max": 400,
+        "h_max": 200,
+        "npshr_max": 15
+      }
+    },
+    {
+      "id": "aquaterra-9",
+      "model": "Caprari MEC-MR125/2C",
+      "size": "MEC-MR125/2C",
+      "article": "",
+      "type": "Clear liquids",
+      "curve": "Расчётная",
+      "rpm": 1450,
+      "rpm_estimated": true,
+      "dia": null,
+      "flange": "150х125",
+      "motor": "57 kW",
+      "brand": "Caprari",
+      "dn_in": 150.0,
+      "power_max": 57.0,
+      "in_stock": false,
+      "q_min": 144.0,
+      "q_max": 360.0,
+      "h_min": 50.0,
+      "h_max": 128.0,
+      "selectable": true,
+      "estimated": true,
+      "head_estimated_from_power": false,
+      "source": "https://aquaterra.pro/catalog/nasosy-i-nasosnye-stantsii/konsolnye-centrobezhnye-nasosy/nasos-caprari-mec-mr125-2c/",
+      "wheel_type": "Двухступенчатый",
+      "curves_by_rpm": {},
+      "operating_zone": [
+        [
+          144.0,
+          50.0
+        ],
+        [
+          360.0,
+          50.0
+        ],
+        [
+          360.0,
+          128.0
+        ],
+        [
+          144.0,
+          128.0
+        ]
+      ],
+      "min_flow_q": 144.0,
+      "approximation": {
+        "design_q": 360.0,
+        "design_h": 50.0,
+        "base_rpm": 1450,
+        "rpm_values": [
+          1450
+        ],
+        "shutoff_head": 142.86,
+        "curve_q_max": 414.0,
+        "bep_q": 252.0,
+        "bep_eff": 75,
+        "npshr_base": 2,
+        "npshr_at_design": 7
+      },
+      "chart": {
+        "style": "simple",
+        "x_max": 500,
+        "h_max": 160,
+        "npshr_max": 15
+      }
+    },
+    {
+      "id": "aquaterra-10",
+      "model": "Caprari MEC-MR125/2D",
+      "size": "MEC-MR125/2D",
+      "article": "",
+      "type": "Clear liquids",
+      "curve": "Расчётная",
+      "rpm": 1450,
+      "rpm_estimated": true,
+      "dia": null,
+      "flange": "",
+      "motor": "Не указано",
+      "brand": "Caprari",
+      "dn_in": null,
+      "power_max": null,
+      "in_stock": true,
+      "q_min": 0.0,
+      "q_max": 0.0,
+      "h_min": 0.0,
+      "h_max": 0.0,
+      "selectable": false,
+      "estimated": true,
+      "head_estimated_from_power": false,
+      "source": "https://aquaterra.pro/catalog/nasosy-i-nasosnye-stantsii/konsolnye-centrobezhnye-nasosy/nasos-caprari-mec-mr125-2d/",
+      "wheel_type": "",
+      "curves_by_rpm": {},
+      "operating_zone": [],
+      "min_flow_q": 0.0,
+      "approximation": {
+        "design_q": 1,
+        "design_h": 1,
+        "base_rpm": 1450,
+        "rpm_values": [
+          1450
+        ],
+        "shutoff_head": 1.3,
+        "curve_q_max": 1,
+        "bep_q": 0.0,
+        "bep_eff": 75,
+        "npshr_base": 2,
+        "npshr_at_design": 7
+      },
+      "chart": {
+        "style": "simple",
+        "x_max": 100,
+        "h_max": 20,
+        "npshr_max": 15
+      }
+    },
+    {
+      "id": "780213",
+      "model": "Caprari MEC-MR80-4/3A",
+      "size": "MEC-MR80-4/3A",
+      "article": "780213",
+      "type": "Clear liquids",
+      "curve": "Расчётная",
+      "rpm": 2900,
+      "rpm_estimated": true,
+      "dia": null,
+      "flange": "100х80",
+      "motor": "30 kW",
+      "brand": "Caprari",
+      "dn_in": 100.0,
+      "power_max": 30.0,
+      "in_stock": false,
+      "q_min": 43.0,
+      "q_max": 130.0,
+      "h_min": 58.0,
+      "h_max": 126.0,
+      "selectable": true,
+      "estimated": true,
+      "head_estimated_from_power": false,
+      "source": "https://aquaterra.pro/catalog/nasosy-i-nasosnye-stantsii/konsolnye-centrobezhnye-nasosy/nasos-caprari-mec-mr80-4-3a/",
+      "wheel_type": "Многоступенчатый",
+      "curves_by_rpm": {},
+      "operating_zone": [
+        [
+          43.0,
+          58.0
+        ],
+        [
+          130.0,
+          58.0
+        ],
+        [
+          130.0,
+          126.0
+        ],
+        [
+          43.0,
+          126.0
+        ]
+      ],
+      "min_flow_q": 43.0,
+      "approximation": {
+        "design_q": 130.0,
+        "design_h": 58.0,
+        "base_rpm": 2900,
+        "rpm_values": [
+          2900
+        ],
+        "shutoff_head": 134.35,
+        "curve_q_max": 149.5,
+        "bep_q": 86.5,
+        "bep_eff": 75.0,
+        "npshr_base": 2,
+        "npshr_at_design": 7
+      },
+      "chart": {
+        "style": "simple",
+        "x_max": 200,
+        "h_max": 160,
+        "npshr_max": 15
+      }
+    },
+    {
+      "id": "780846",
+      "model": "Caprari MEC-MR80/2A",
+      "size": "MEC-MR80/2A",
+      "article": "780846",
+      "type": "Clear liquids",
+      "curve": "Расчётная",
+      "rpm": 2900,
+      "rpm_estimated": true,
+      "dia": null,
+      "flange": "100х80",
+      "motor": "21 kW",
+      "brand": "Caprari",
+      "dn_in": 100.0,
+      "power_max": 21.0,
+      "in_stock": false,
+      "q_min": 55.0,
+      "q_max": 130.0,
+      "h_min": 32.0,
+      "h_max": 85.0,
+      "selectable": true,
+      "estimated": true,
+      "head_estimated_from_power": false,
+      "source": "https://aquaterra.pro/catalog/nasosy-i-nasosnye-stantsii/konsolnye-centrobezhnye-nasosy/nasos-caprari-mec-mr80-2a/",
+      "wheel_type": "Двухступенчатый",
+      "curves_by_rpm": {},
+      "operating_zone": [
+        [
+          55.0,
+          32.0
+        ],
+        [
+          130.0,
+          32.0
+        ],
+        [
+          130.0,
+          85.0
+        ],
+        [
+          55.0,
+          85.0
+        ]
+      ],
+      "min_flow_q": 55.0,
+      "approximation": {
+        "design_q": 130.0,
+        "design_h": 32.0,
+        "base_rpm": 2900,
+        "rpm_values": [
+          2900
+        ],
+        "shutoff_head": 96.55,
+        "curve_q_max": 149.5,
+        "bep_q": 92.5,
+        "bep_eff": 73.0,
+        "npshr_base": 2,
+        "npshr_at_design": 7
+      },
+      "chart": {
+        "style": "simple",
+        "x_max": 200,
+        "h_max": 120,
+        "npshr_max": 15
+      }
+    },
+    {
+      "id": "aquaterra-13",
+      "model": "Cornell 4NNT-RP-EM16K-4",
+      "size": "4NNT-RP-EM16K-4",
+      "article": "",
+      "type": "Clear liquids",
+      "curve": "Расчётная",
+      "rpm": 2900,
+      "rpm_estimated": true,
+      "dia": null,
+      "flange": "150х100",
+      "motor": "90 kW",
+      "brand": "Cornell",
+      "dn_in": 150.0,
+      "power_max": 90.0,
+      "in_stock": false,
+      "q_min": 150.0,
+      "q_max": 250.0,
+      "h_min": 97.0,
+      "h_max": 97.0,
+      "selectable": true,
+      "estimated": true,
+      "head_estimated_from_power": false,
+      "source": "https://aquaterra.pro/catalog/nasosy-i-nasosnye-stantsii/konsolnye-centrobezhnye-nasosy/nasos-cornell-4nnt-rp-em16k-4/",
+      "wheel_type": "Одноступенчатый",
+      "curves_by_rpm": {},
+      "operating_zone": [
+        [
+          150.0,
+          97.0
+        ],
+        [
+          250.0,
+          97.0
+        ],
+        [
+          250.0,
+          97.0
+        ],
+        [
+          150.0,
+          97.0
+        ]
+      ],
+      "min_flow_q": 150.0,
+      "approximation": {
+        "design_q": 250.0,
+        "design_h": 97.0,
+        "base_rpm": 2900,
+        "rpm_values": [
+          2900
+        ],
+        "shutoff_head": 126.1,
+        "curve_q_max": 287.5,
+        "bep_q": 200.0,
+        "bep_eff": 75,
+        "npshr_base": 2,
+        "npshr_at_design": 7
+      },
+      "chart": {
+        "style": "simple",
+        "x_max": 300,
+        "h_max": 140,
+        "npshr_max": 15
+      }
+    },
+    {
+      "id": "aquaterra-14",
+      "model": "Cornell 5HH-EM16",
+      "size": "5HH-EM16",
+      "article": "",
+      "type": "Clear liquids",
+      "curve": "Расчётная",
+      "rpm": 1450,
+      "rpm_estimated": true,
+      "dia": null,
+      "flange": "200х125",
+      "motor": "180 kW",
+      "brand": "Cornell",
+      "dn_in": 200.0,
+      "power_max": 180.0,
+      "in_stock": false,
+      "q_min": 250.0,
+      "q_max": 500.0,
+      "h_min": 90.0,
+      "h_max": 90.0,
+      "selectable": true,
+      "estimated": true,
+      "head_estimated_from_power": false,
+      "source": "https://aquaterra.pro/catalog/nasosy-i-nasosnye-stantsii/konsolnye-centrobezhnye-nasosy/nasos-cornell-5hh-em16/",
+      "wheel_type": "Одноступенчатый",
+      "curves_by_rpm": {},
+      "operating_zone": [
+        [
+          250.0,
+          90.0
+        ],
+        [
+          500.0,
+          90.0
+        ],
+        [
+          500.0,
+          90.0
+        ],
+        [
+          250.0,
+          90.0
+        ]
+      ],
+      "min_flow_q": 250.0,
+      "approximation": {
+        "design_q": 500.0,
+        "design_h": 90.0,
+        "base_rpm": 1450,
+        "rpm_values": [
+          1450
+        ],
+        "shutoff_head": 117.0,
+        "curve_q_max": 575.0,
+        "bep_q": 375.0,
+        "bep_eff": 75,
+        "npshr_base": 2,
+        "npshr_at_design": 7
+      },
+      "chart": {
+        "style": "simple",
+        "x_max": 600,
+        "h_max": 140,
+        "npshr_max": 15
+      }
+    },
+    {
+      "id": "aquaterra-15",
+      "model": "Cornell 5HH-EM16-3",
+      "size": "5HH-EM16-3",
+      "article": "",
+      "type": "Clear liquids",
+      "curve": "Расчётная",
+      "rpm": 1450,
+      "rpm_estimated": true,
+      "dia": null,
+      "flange": "200х125",
+      "motor": "180 kW",
+      "brand": "Cornell",
+      "dn_in": 200.0,
+      "power_max": 180.0,
+      "in_stock": false,
+      "q_min": 250.0,
+      "q_max": 500.0,
+      "h_min": 90.0,
+      "h_max": 90.0,
+      "selectable": true,
+      "estimated": true,
+      "head_estimated_from_power": false,
+      "source": "https://aquaterra.pro/catalog/nasosy-i-nasosnye-stantsii/konsolnye-centrobezhnye-nasosy/nasos-cornell-5hh-em16-3/",
+      "wheel_type": "Одноступенчатый",
+      "curves_by_rpm": {},
+      "operating_zone": [
+        [
+          250.0,
+          90.0
+        ],
+        [
+          500.0,
+          90.0
+        ],
+        [
+          500.0,
+          90.0
+        ],
+        [
+          250.0,
+          90.0
+        ]
+      ],
+      "min_flow_q": 250.0,
+      "approximation": {
+        "design_q": 500.0,
+        "design_h": 90.0,
+        "base_rpm": 1450,
+        "rpm_values": [
+          1450
+        ],
+        "shutoff_head": 117.0,
+        "curve_q_max": 575.0,
+        "bep_q": 375.0,
+        "bep_eff": 75,
+        "npshr_base": 2,
+        "npshr_at_design": 7
+      },
+      "chart": {
+        "style": "simple",
+        "x_max": 600,
+        "h_max": 140,
+        "npshr_max": 15
+      }
+    },
+    {
+      "id": "TC01931",
+      "model": "Cornell 5HH-F16",
+      "size": "5HH-F16",
+      "article": "TC01931",
+      "type": "Clear liquids",
+      "curve": "Расчётная",
+      "rpm": 1450,
+      "rpm_estimated": true,
+      "dia": null,
+      "flange": "200х125",
+      "motor": "180 kW",
+      "brand": "Cornell",
+      "dn_in": 200.0,
+      "power_max": 180.0,
+      "in_stock": true,
+      "q_min": 250.0,
+      "q_max": 500.0,
+      "h_min": 90.0,
+      "h_max": 90.0,
+      "selectable": true,
+      "estimated": true,
+      "head_estimated_from_power": false,
+      "source": "https://aquaterra.pro/catalog/nasosy-i-nasosnye-stantsii/konsolnye-centrobezhnye-nasosy/nasos-cornell-5hh-f16/",
+      "wheel_type": "Одноступенчатый",
+      "curves_by_rpm": {},
+      "operating_zone": [
+        [
+          250.0,
+          90.0
+        ],
+        [
+          500.0,
+          90.0
+        ],
+        [
+          500.0,
+          90.0
+        ],
+        [
+          250.0,
+          90.0
+        ]
+      ],
+      "min_flow_q": 250.0,
+      "approximation": {
+        "design_q": 500.0,
+        "design_h": 90.0,
+        "base_rpm": 1450,
+        "rpm_values": [
+          1450
+        ],
+        "shutoff_head": 117.0,
+        "curve_q_max": 575.0,
+        "bep_q": 375.0,
+        "bep_eff": 75,
+        "npshr_base": 2,
+        "npshr_at_design": 7
+      },
+      "chart": {
+        "style": "simple",
+        "x_max": 600,
+        "h_max": 140,
+        "npshr_max": 15
+      }
+    },
+    {
+      "id": "TC00015",
+      "model": "Cornell 5RB-EM16-3",
+      "size": "5RB",
+      "article": "TC00015",
+      "type": "Clear liquids",
+      "curve": "Расчётная",
+      "rpm": 2229,
+      "rpm_estimated": false,
+      "dia": 343,
+      "flange": "200х125",
+      "motor": "150 kW",
+      "brand": "Cornell",
+      "dn_in": 200.0,
+      "power_max": 150.0,
+      "in_stock": true,
+      "q_min": 250.0,
+      "q_max": 500.0,
+      "h_min": 70.0,
+      "h_max": 70.0,
+      "selectable": true,
+      "estimated": true,
+      "head_estimated_from_power": false,
+      "source": "https://aquaterra.pro/catalog/nasosy-i-nasosnye-stantsii/konsolnye-centrobezhnye-nasosy/nasos-cornell-5rb-em16-3/",
+      "wheel_type": "Одноступенчатый",
+      "curves_by_rpm": {},
+      "operating_zone": [
+        [
+          250.0,
+          70.0
+        ],
+        [
+          500.0,
+          70.0
+        ],
+        [
+          500.0,
+          70.0
+        ],
+        [
+          250.0,
+          70.0
+        ]
+      ],
+      "min_flow_q": 136,
+      "approximation": {
+        "design_q": 500,
+        "design_h": 70,
+        "base_rpm": 2229,
+        "rpm_values": [
+          1600,
+          2229,
+          2400
+        ],
+        "shutoff_head": 95,
+        "curve_q_max": 650,
+        "bep_q": 500,
+        "bep_eff": 86,
+        "npshr_base": 2,
+        "npshr_at_design": 7
+      },
+      "chart": {
+        "style": "reference",
+        "x_max": 700,
+        "h_max": 120,
+        "npshr_max": 15,
+        "eff_isolines": [
+          {
+            "label": "70",
+            "points": [
+              [
+                136,
+                46
+              ],
+              [
+                146,
+                64
+              ],
+              [
+                158,
+                84
+              ],
+              [
+                178,
+                108
+              ]
+            ],
+            "label_point": [
+              146,
+              64
+            ]
+          },
+          {
+            "label": "80",
+            "points": [
+              [
+                205,
+                43
+              ],
+              [
+                228,
+                62
+              ],
+              [
+                255,
+                83
+              ],
+              [
+                286,
+                106
+              ]
+            ],
+            "label_point": [
+              228,
+              62
+            ]
+          },
+          {
+            "label": "85",
+            "points": [
+              [
+                270,
+                39
+              ],
+              [
+                302,
+                58
+              ],
+              [
+                337,
+                78
+              ],
+              [
+                375,
+                101
+              ]
+            ],
+            "label_point": [
+              337,
+              78
+            ]
+          },
+          {
+            "label": "86",
+            "points": [
+              [
+                330,
+                35
+              ],
+              [
+                370,
+                53
+              ],
+              [
+                412,
+                73
+              ],
+              [
+                456,
+                95
+              ]
+            ],
+            "label_point": [
+              412,
+              73
+            ]
+          },
+          {
+            "label": "86.4",
+            "points": [
+              [
+                385,
+                32
+              ],
+              [
+                430,
+                49
+              ],
+              [
+                478,
+                69
+              ],
+              [
+                527,
+                89
+              ]
+            ],
+            "label_point": [
+              478,
+              69
+            ]
+          },
+          {
+            "label": "85",
+            "points": [
+              [
+                445,
+                29
+              ],
+              [
+                493,
+                45
+              ],
+              [
+                548,
+                63
+              ],
+              [
+                610,
+                82
+              ]
+            ],
+            "label_point": [
+              548,
+              63
+            ]
+          },
+          {
+            "label": "80",
+            "points": [
+              [
+                505,
+                27
+              ],
+              [
+                555,
+                42
+              ],
+              [
+                615,
+                58
+              ],
+              [
+                680,
+                74
+              ]
+            ],
+            "label_point": [
+              615,
+              58
+            ]
+          }
+        ],
+        "power_isolines": [
+          {
+            "label": "30 kW",
+            "points": [
+              [
+                110,
+                112
+              ],
+              [
+                260,
+                84
+              ],
+              [
+                410,
+                58
+              ],
+              [
+                550,
+                38
+              ]
+            ],
+            "label_point": [
+              410,
+              58
+            ]
+          },
+          {
+            "label": "37 kW",
+            "points": [
+              [
+                175,
+                115
+              ],
+              [
+                320,
+                88
+              ],
+              [
+                465,
+                63
+              ],
+              [
+                600,
+                44
+              ]
+            ],
+            "label_point": [
+              465,
+              63
+            ]
+          },
+          {
+            "label": "45 kW",
+            "points": [
+              [
+                235,
+                117
+              ],
+              [
+                375,
+                91
+              ],
+              [
+                515,
+                67
+              ],
+              [
+                645,
+                49
+              ]
+            ],
+            "label_point": [
+              515,
+              67
+            ]
+          },
+          {
+            "label": "55 kW",
+            "points": [
+              [
+                295,
+                118
+              ],
+              [
+                430,
+                94
+              ],
+              [
+                560,
+                72
+              ],
+              [
+                680,
+                55
+              ]
+            ],
+            "label_point": [
+              560,
+              72
+            ]
+          },
+          {
+            "label": "75 kW",
+            "points": [
+              [
+                365,
+                119
+              ],
+              [
+                485,
+                97
+              ],
+              [
+                600,
+                77
+              ],
+              [
+                700,
+                63
+              ]
+            ],
+            "label_point": [
+              600,
+              77
+            ]
+          },
+          {
+            "label": "90 kW",
+            "points": [
+              [
+                435,
+                119
+              ],
+              [
+                540,
+                100
+              ],
+              [
+                635,
+                83
+              ],
+              [
+                700,
+                73
+              ]
+            ],
+            "label_point": [
+              635,
+              83
+            ]
+          },
+          {
+            "label": "111 kW",
+            "points": [
+              [
+                505,
+                119
+              ],
+              [
+                590,
+                104
+              ],
+              [
+                665,
+                91
+              ],
+              [
+                700,
+                85
+              ]
+            ],
+            "label_point": [
+              665,
+              91
+            ]
+          },
+          {
+            "label": "150 kW",
+            "points": [
+              [
+                575,
+                119
+              ],
+              [
+                635,
+                109
+              ],
+              [
+                680,
+                101
+              ],
+              [
+                700,
+                98
+              ]
+            ],
+            "label_point": [
+              680,
+              101
+            ]
+          }
+        ]
+      },
+      "bep_percent": 86,
+      "verify_point": {
+        "q": 500,
+        "h": 70,
+        "eff": 86,
+        "bep": 86
+      }
+    },
+    {
+      "id": "ТС01196",
+      "model": "Cornell 6HH-F18DB",
+      "size": "6HH-F18DB",
+      "article": "ТС01196",
+      "type": "Clear liquids",
+      "curve": "Расчётная",
+      "rpm": 1450,
+      "rpm_estimated": true,
+      "dia": null,
+      "flange": "200х151",
+      "motor": "225 kW",
+      "brand": "Cornell",
+      "dn_in": 200.0,
+      "power_max": 225.0,
+      "in_stock": true,
+      "q_min": 300.0,
+      "q_max": 600.0,
+      "h_min": 90.0,
+      "h_max": 90.0,
+      "selectable": true,
+      "estimated": true,
+      "head_estimated_from_power": false,
+      "source": "https://aquaterra.pro/catalog/nasosy-i-nasosnye-stantsii/konsolnye-centrobezhnye-nasosy/nasos-cornell-6hh-f18db/",
+      "wheel_type": "Одноступенчатый",
+      "curves_by_rpm": {},
+      "operating_zone": [
+        [
+          300.0,
+          90.0
+        ],
+        [
+          600.0,
+          90.0
+        ],
+        [
+          600.0,
+          90.0
+        ],
+        [
+          300.0,
+          90.0
+        ]
+      ],
+      "min_flow_q": 300.0,
+      "approximation": {
+        "design_q": 600.0,
+        "design_h": 90.0,
+        "base_rpm": 1450,
+        "rpm_values": [
+          1450
+        ],
+        "shutoff_head": 117.0,
+        "curve_q_max": 690.0,
+        "bep_q": 450.0,
+        "bep_eff": 75,
+        "npshr_base": 2,
+        "npshr_at_design": 7
+      },
+      "chart": {
+        "style": "simple",
+        "x_max": 800,
+        "h_max": 140,
+        "npshr_max": 15
+      }
+    },
+    {
+      "id": "aquaterra-19",
+      "model": "Cornell 6HН-EM18DB",
+      "size": "6HН-EM18DB",
+      "article": "",
+      "type": "Clear liquids",
+      "curve": "Расчётная",
+      "rpm": 1450,
+      "rpm_estimated": true,
+      "dia": null,
+      "flange": "200х152",
+      "motor": "200 kW",
+      "brand": "Cornell",
+      "dn_in": 200.0,
+      "power_max": 200.0,
+      "in_stock": false,
+      "q_min": 300.0,
+      "q_max": 600.0,
+      "h_min": 90.0,
+      "h_max": 90.0,
+      "selectable": true,
+      "estimated": true,
+      "head_estimated_from_power": false,
+      "source": "https://aquaterra.pro/catalog/nasosy-i-nasosnye-stantsii/konsolnye-centrobezhnye-nasosy/nasos-cornell-6hn-em18db/",
+      "wheel_type": "Одноступенчатый",
+      "curves_by_rpm": {},
+      "operating_zone": [
+        [
+          300.0,
+          90.0
+        ],
+        [
+          600.0,
+          90.0
+        ],
+        [
+          600.0,
+          90.0
+        ],
+        [
+          300.0,
+          90.0
+        ]
+      ],
+      "min_flow_q": 300.0,
+      "approximation": {
+        "design_q": 600.0,
+        "design_h": 90.0,
+        "base_rpm": 1450,
+        "rpm_values": [
+          1450
+        ],
+        "shutoff_head": 117.0,
+        "curve_q_max": 690.0,
+        "bep_q": 450.0,
+        "bep_eff": 75,
+        "npshr_base": 2,
+        "npshr_at_design": 7
+      },
+      "chart": {
+        "style": "simple",
+        "x_max": 800,
+        "h_max": 140,
+        "npshr_max": 15
+      }
+    },
+    {
+      "id": "TC09207",
+      "model": "Cornell 6RB-EM18-1",
+      "size": "6RB-EM18-1",
+      "article": "TC09207",
+      "type": "Clear liquids",
+      "curve": "Расчётная",
+      "rpm": 1450,
+      "rpm_estimated": true,
+      "dia": null,
+      "flange": "250х150",
+      "motor": "200 kW",
+      "brand": "Cornell",
+      "dn_in": 250.0,
+      "power_max": 200.0,
+      "in_stock": true,
+      "q_min": 300.0,
+      "q_max": 600.0,
+      "h_min": 70.0,
+      "h_max": 70.0,
+      "selectable": true,
+      "estimated": true,
+      "head_estimated_from_power": false,
+      "source": "https://aquaterra.pro/catalog/nasosy-i-nasosnye-stantsii/konsolnye-centrobezhnye-nasosy/nasos-cornell-6rb-em18-1/",
+      "wheel_type": "Одноступенчатый",
+      "curves_by_rpm": {},
+      "operating_zone": [
+        [
+          300.0,
+          70.0
+        ],
+        [
+          600.0,
+          70.0
+        ],
+        [
+          600.0,
+          70.0
+        ],
+        [
+          300.0,
+          70.0
+        ]
+      ],
+      "min_flow_q": 300.0,
+      "approximation": {
+        "design_q": 600.0,
+        "design_h": 70.0,
+        "base_rpm": 1450,
+        "rpm_values": [
+          1450
+        ],
+        "shutoff_head": 91.0,
+        "curve_q_max": 690.0,
+        "bep_q": 450.0,
+        "bep_eff": 75,
+        "npshr_base": 2,
+        "npshr_at_design": 7
+      },
+      "chart": {
+        "style": "simple",
+        "x_max": 800,
+        "h_max": 120,
+        "npshr_max": 15
+      }
+    },
+    {
+      "id": "aquaterra-21",
+      "model": "Cornell 6RB-EM18-3",
+      "size": "6RB-EM18-3",
+      "article": "",
+      "type": "Clear liquids",
+      "curve": "Расчётная",
+      "rpm": 1450,
+      "rpm_estimated": true,
+      "dia": null,
+      "flange": "250х150",
+      "motor": "200 kW",
+      "brand": "Cornell",
+      "dn_in": 250.0,
+      "power_max": 200.0,
+      "in_stock": false,
+      "q_min": 300.0,
+      "q_max": 600.0,
+      "h_min": 70.0,
+      "h_max": 70.0,
+      "selectable": true,
+      "estimated": true,
+      "head_estimated_from_power": false,
+      "source": "https://aquaterra.pro/catalog/nasosy-i-nasosnye-stantsii/konsolnye-centrobezhnye-nasosy/nasos-cornell-6rb-em18-3/",
+      "wheel_type": "Одноступенчатый",
+      "curves_by_rpm": {},
+      "operating_zone": [
+        [
+          300.0,
+          70.0
+        ],
+        [
+          600.0,
+          70.0
+        ],
+        [
+          600.0,
+          70.0
+        ],
+        [
+          300.0,
+          70.0
+        ]
+      ],
+      "min_flow_q": 300.0,
+      "approximation": {
+        "design_q": 600.0,
+        "design_h": 70.0,
+        "base_rpm": 1450,
+        "rpm_values": [
+          1450
+        ],
+        "shutoff_head": 91.0,
+        "curve_q_max": 690.0,
+        "bep_q": 450.0,
+        "bep_eff": 75,
+        "npshr_base": 2,
+        "npshr_at_design": 7
+      },
+      "chart": {
+        "style": "simple",
+        "x_max": 800,
+        "h_max": 120,
+        "npshr_max": 15
+      }
+    },
+    {
+      "id": "ТС09296",
+      "model": "Cornell 6RB-EM18-3-RD",
+      "size": "6RB-EM18-3-RD",
+      "article": "ТС09296",
+      "type": "Clear liquids",
+      "curve": "Расчётная",
+      "rpm": 1450,
+      "rpm_estimated": true,
+      "dia": null,
+      "flange": "250х151",
+      "motor": "200 kW",
+      "brand": "Cornell",
+      "dn_in": 250.0,
+      "power_max": 200.0,
+      "in_stock": true,
+      "q_min": 300.0,
+      "q_max": 600.0,
+      "h_min": 70.0,
+      "h_max": 70.0,
+      "selectable": true,
+      "estimated": true,
+      "head_estimated_from_power": false,
+      "source": "https://aquaterra.pro/catalog/nasosy-i-nasosnye-stantsii/konsolnye-centrobezhnye-nasosy/nasos-cornell-6rb-em18-3-rd/",
+      "wheel_type": "Одноступенчатый",
+      "curves_by_rpm": {},
+      "operating_zone": [
+        [
+          300.0,
+          70.0
+        ],
+        [
+          600.0,
+          70.0
+        ],
+        [
+          600.0,
+          70.0
+        ],
+        [
+          300.0,
+          70.0
+        ]
+      ],
+      "min_flow_q": 300.0,
+      "approximation": {
+        "design_q": 600.0,
+        "design_h": 70.0,
+        "base_rpm": 1450,
+        "rpm_values": [
+          1450
+        ],
+        "shutoff_head": 91.0,
+        "curve_q_max": 690.0,
+        "bep_q": 450.0,
+        "bep_eff": 75,
+        "npshr_base": 2,
+        "npshr_at_design": 7
+      },
+      "chart": {
+        "style": "simple",
+        "x_max": 800,
+        "h_max": 120,
+        "npshr_max": 15
+      }
+    },
+    {
+      "id": "aquaterra-23",
+      "model": "Cornell 6RB-F18",
+      "size": "6RB-F18",
+      "article": "",
+      "type": "Clear liquids",
+      "curve": "Расчётная",
+      "rpm": 1450,
+      "rpm_estimated": true,
+      "dia": null,
+      "flange": "",
+      "motor": "Не указано",
+      "brand": "Cornell",
+      "dn_in": null,
+      "power_max": null,
+      "in_stock": true,
+      "q_min": 0.0,
+      "q_max": 0.0,
+      "h_min": 0.0,
+      "h_max": 0.0,
+      "selectable": false,
+      "estimated": true,
+      "head_estimated_from_power": false,
+      "source": "https://aquaterra.pro/catalog/nasosy-i-nasosnye-stantsii/konsolnye-centrobezhnye-nasosy/nasos-cornell-6rb-f18/",
+      "wheel_type": "",
+      "curves_by_rpm": {},
+      "operating_zone": [],
+      "min_flow_q": 0.0,
+      "approximation": {
+        "design_q": 1,
+        "design_h": 1,
+        "base_rpm": 1450,
+        "rpm_values": [
+          1450
+        ],
+        "shutoff_head": 1.3,
+        "curve_q_max": 1,
+        "bep_q": 0.0,
+        "bep_eff": 75,
+        "npshr_base": 2,
+        "npshr_at_design": 7
+      },
+      "chart": {
+        "style": "simple",
+        "x_max": 100,
+        "h_max": 20,
+        "npshr_max": 15
+      }
+    },
+    {
+      "id": "ТС01135",
+      "model": "Cornell 8HH-F18DB",
+      "size": "8HH-F18DB",
+      "article": "ТС01135",
+      "type": "Clear liquids",
+      "curve": "Расчётная",
+      "rpm": 1450,
+      "rpm_estimated": true,
+      "dia": null,
+      "flange": "250х200",
+      "motor": "300 kW",
+      "brand": "Cornell",
+      "dn_in": 250.0,
+      "power_max": 300.0,
+      "in_stock": false,
+      "q_min": 300.0,
+      "q_max": 750.0,
+      "h_min": 90.0,
+      "h_max": 90.0,
+      "selectable": true,
+      "estimated": true,
+      "head_estimated_from_power": false,
+      "source": "https://aquaterra.pro/catalog/nasosy-i-nasosnye-stantsii/konsolnye-centrobezhnye-nasosy/nasos-cornell-8hh-f18db/",
+      "wheel_type": "Одноступенчатый",
+      "curves_by_rpm": {},
+      "operating_zone": [
+        [
+          300.0,
+          90.0
+        ],
+        [
+          750.0,
+          90.0
+        ],
+        [
+          750.0,
+          90.0
+        ],
+        [
+          300.0,
+          90.0
+        ]
+      ],
+      "min_flow_q": 300.0,
+      "approximation": {
+        "design_q": 750.0,
+        "design_h": 90.0,
+        "base_rpm": 1450,
+        "rpm_values": [
+          1450
+        ],
+        "shutoff_head": 117.0,
+        "curve_q_max": 862.5,
+        "bep_q": 525.0,
+        "bep_eff": 75,
+        "npshr_base": 2,
+        "npshr_at_design": 7
+      },
+      "chart": {
+        "style": "simple",
+        "x_max": 900,
+        "h_max": 140,
+        "npshr_max": 15
+      }
+    },
+    {
+      "id": "aquaterra-25",
+      "model": "Rovatti F33K100H/2E",
+      "size": "F33K100H/2E",
+      "article": "",
+      "type": "Clear liquids",
+      "curve": "Расчётная",
+      "rpm": 2900,
+      "rpm_estimated": true,
+      "dia": null,
+      "flange": "",
+      "motor": "70 kW",
+      "brand": "Rovatti",
+      "dn_in": null,
+      "power_max": 70.0,
+      "in_stock": true,
+      "q_min": 50.0,
+      "q_max": 120.0,
+      "h_min": 136.48,
+      "h_max": 184.25,
+      "selectable": true,
+      "estimated": true,
+      "head_estimated_from_power": true,
+      "source": "https://aquaterra.pro/catalog/nasosy-i-nasosnye-stantsii/konsolnye-centrobezhnye-nasosy/nasos-rovatti-f33k100h-2e/",
+      "wheel_type": "Одноступенчатый",
+      "curves_by_rpm": {},
+      "operating_zone": [
+        [
+          50.0,
+          136.48
+        ],
+        [
+          120.0,
+          136.48
+        ],
+        [
+          120.0,
+          184.25
+        ],
+        [
+          50.0,
+          184.25
+        ]
+      ],
+      "min_flow_q": 50.0,
+      "approximation": {
+        "design_q": 120.0,
+        "design_h": 136.48,
+        "base_rpm": 2900,
+        "rpm_values": [
+          2900
+        ],
+        "shutoff_head": 194.29,
+        "curve_q_max": 138.0,
+        "bep_q": 85.0,
+        "bep_eff": 75,
+        "npshr_base": 2,
+        "npshr_at_design": 7
+      },
+      "chart": {
+        "style": "simple",
+        "x_max": 200,
+        "h_max": 220,
+        "npshr_max": 15
+      }
+    },
+    {
+      "id": "aquaterra-26",
+      "model": "Rovatti F33K100H/3E",
+      "size": "F33K100H/3E",
+      "article": "",
+      "type": "Clear liquids",
+      "curve": "Расчётная",
+      "rpm": 2900,
+      "rpm_estimated": true,
+      "dia": null,
+      "flange": "",
+      "motor": "80 kW",
+      "brand": "Rovatti",
+      "dn_in": null,
+      "power_max": 80.0,
+      "in_stock": true,
+      "q_min": 40.0,
+      "q_max": 130.0,
+      "h_min": 143.98,
+      "h_max": 194.37,
+      "selectable": true,
+      "estimated": true,
+      "head_estimated_from_power": true,
+      "source": "https://aquaterra.pro/catalog/nasosy-i-nasosnye-stantsii/konsolnye-centrobezhnye-nasosy/nasos-rovatti-f33k100h-3e/",
+      "wheel_type": "Одноступенчатый",
+      "curves_by_rpm": {},
+      "operating_zone": [
+        [
+          40.0,
+          143.98
+        ],
+        [
+          130.0,
+          143.98
+        ],
+        [
+          130.0,
+          194.37
+        ],
+        [
+          40.0,
+          194.37
+        ]
+      ],
+      "min_flow_q": 40.0,
+      "approximation": {
+        "design_q": 130.0,
+        "design_h": 143.98,
+        "base_rpm": 2900,
+        "rpm_values": [
+          2900
+        ],
+        "shutoff_head": 199.64,
+        "curve_q_max": 149.5,
+        "bep_q": 85.0,
+        "bep_eff": 75,
+        "npshr_base": 2,
+        "npshr_at_design": 7
+      },
+      "chart": {
+        "style": "simple",
+        "x_max": 200,
+        "h_max": 220,
+        "npshr_max": 15
+      }
+    },
+    {
+      "id": "aquaterra-27",
+      "model": "Rovatti F34K125/2AM",
+      "size": "F34K125/2AM",
+      "article": "",
+      "type": "Clear liquids",
+      "curve": "Расчётная",
+      "rpm": 2900,
+      "rpm_estimated": true,
+      "dia": null,
+      "flange": "",
+      "motor": "110 kW",
+      "brand": "Rovatti",
+      "dn_in": null,
+      "power_max": 110.0,
+      "in_stock": false,
+      "q_min": 60.0,
+      "q_max": 220.0,
+      "h_min": 116.98,
+      "h_max": 157.92,
+      "selectable": true,
+      "estimated": true,
+      "head_estimated_from_power": true,
+      "source": "https://aquaterra.pro/catalog/nasosy-i-nasosnye-stantsii/konsolnye-centrobezhnye-nasosy/nasos-rovatti-f34k125-2am/",
+      "wheel_type": "Двухступенчатый",
+      "curves_by_rpm": {},
+      "operating_zone": [
+        [
+          60.0,
+          116.98
+        ],
+        [
+          220.0,
+          116.98
+        ],
+        [
+          220.0,
+          157.92
+        ],
+        [
+          60.0,
+          157.92
+        ]
+      ],
+      "min_flow_q": 60.0,
+      "approximation": {
+        "design_q": 220.0,
+        "design_h": 116.98,
+        "base_rpm": 2900,
+        "rpm_values": [
+          2900
+        ],
+        "shutoff_head": 161.21,
+        "curve_q_max": 253.0,
+        "bep_q": 140.0,
+        "bep_eff": 75,
+        "npshr_base": 2,
+        "npshr_at_design": 7
+      },
+      "chart": {
+        "style": "simple",
+        "x_max": 300,
+        "h_max": 180,
+        "npshr_max": 15
+      }
+    },
+    {
+      "id": "aquaterra-28",
+      "model": "Rovatti F34K125/2AM-CF",
+      "size": "F34K125/2AM-CF",
+      "article": "",
+      "type": "Clear liquids",
+      "curve": "Расчётная",
+      "rpm": 2900,
+      "rpm_estimated": true,
+      "dia": null,
+      "flange": "",
+      "motor": "110 kW",
+      "brand": "Rovatti",
+      "dn_in": null,
+      "power_max": 110.0,
+      "in_stock": true,
+      "q_min": 60.0,
+      "q_max": 220.0,
+      "h_min": 116.98,
+      "h_max": 157.92,
+      "selectable": true,
+      "estimated": true,
+      "head_estimated_from_power": true,
+      "source": "https://aquaterra.pro/catalog/nasosy-i-nasosnye-stantsii/konsolnye-centrobezhnye-nasosy/nasos-rovatti-f34k125-2am-cf/",
+      "wheel_type": "Двухступенчатый",
+      "curves_by_rpm": {},
+      "operating_zone": [
+        [
+          60.0,
+          116.98
+        ],
+        [
+          220.0,
+          116.98
+        ],
+        [
+          220.0,
+          157.92
+        ],
+        [
+          60.0,
+          157.92
+        ]
+      ],
+      "min_flow_q": 60.0,
+      "approximation": {
+        "design_q": 220.0,
+        "design_h": 116.98,
+        "base_rpm": 2900,
+        "rpm_values": [
+          2900
+        ],
+        "shutoff_head": 161.21,
+        "curve_q_max": 253.0,
+        "bep_q": 140.0,
+        "bep_eff": 75,
+        "npshr_base": 2,
+        "npshr_at_design": 7
+      },
+      "chart": {
+        "style": "simple",
+        "x_max": 300,
+        "h_max": 180,
+        "npshr_max": 15
+      }
+    },
+    {
+      "id": "aquaterra-29",
+      "model": "Rovatti F34K125/2AN-CF",
+      "size": "F34K125/2AN-CF",
+      "article": "",
+      "type": "Clear liquids",
+      "curve": "Расчётная",
+      "rpm": 2900,
+      "rpm_estimated": true,
+      "dia": null,
+      "flange": "",
+      "motor": "110 kW",
+      "brand": "Rovatti",
+      "dn_in": null,
+      "power_max": 110.0,
+      "in_stock": false,
+      "q_min": 60.0,
+      "q_max": 220.0,
+      "h_min": 116.98,
+      "h_max": 157.92,
+      "selectable": true,
+      "estimated": true,
+      "head_estimated_from_power": true,
+      "source": "https://aquaterra.pro/catalog/nasosy-i-nasosnye-stantsii/konsolnye-centrobezhnye-nasosy/nasos-rovatti-f34k125-2an-cf/",
+      "wheel_type": "Двухступенчатый",
+      "curves_by_rpm": {},
+      "operating_zone": [
+        [
+          60.0,
+          116.98
+        ],
+        [
+          220.0,
+          116.98
+        ],
+        [
+          220.0,
+          157.92
+        ],
+        [
+          60.0,
+          157.92
+        ]
+      ],
+      "min_flow_q": 60.0,
+      "approximation": {
+        "design_q": 220.0,
+        "design_h": 116.98,
+        "base_rpm": 2900,
+        "rpm_values": [
+          2900
+        ],
+        "shutoff_head": 161.21,
+        "curve_q_max": 253.0,
+        "bep_q": 140.0,
+        "bep_eff": 75,
+        "npshr_base": 2,
+        "npshr_at_design": 7
+      },
+      "chart": {
+        "style": "simple",
+        "x_max": 300,
+        "h_max": 180,
+        "npshr_max": 15
+      }
+    },
+    {
+      "id": "aquaterra-30",
+      "model": "Rovatti F34K125/2E-CF",
+      "size": "F34K125/2E-CF",
+      "article": "",
+      "type": "Clear liquids",
+      "curve": "Расчётная",
+      "rpm": 2900,
+      "rpm_estimated": true,
+      "dia": null,
+      "flange": "",
+      "motor": "180 kW",
+      "brand": "Rovatti",
+      "dn_in": null,
+      "power_max": 180.0,
+      "in_stock": true,
+      "q_min": 56.0,
+      "q_max": 210.0,
+      "h_min": 187.17,
+      "h_max": 252.68,
+      "selectable": true,
+      "estimated": true,
+      "head_estimated_from_power": true,
+      "source": "https://aquaterra.pro/catalog/nasosy-i-nasosnye-stantsii/konsolnye-centrobezhnye-nasosy/nasos-rovatti-f34k125-2e-cf/",
+      "wheel_type": "Двухступенчатый",
+      "curves_by_rpm": {},
+      "operating_zone": [
+        [
+          56.0,
+          187.17
+        ],
+        [
+          210.0,
+          187.17
+        ],
+        [
+          210.0,
+          252.68
+        ],
+        [
+          56.0,
+          252.68
+        ]
+      ],
+      "min_flow_q": 56.0,
+      "approximation": {
+        "design_q": 210.0,
+        "design_h": 187.17,
+        "base_rpm": 2900,
+        "rpm_values": [
+          2900
+        ],
+        "shutoff_head": 257.7,
+        "curve_q_max": 241.5,
+        "bep_q": 133.0,
+        "bep_eff": 70.0,
+        "npshr_base": 2,
+        "npshr_at_design": 7
+      },
+      "chart": {
+        "style": "simple",
+        "x_max": 300,
+        "h_max": 300,
+        "npshr_max": 15
+      }
+    },
+    {
+      "id": "009685",
+      "model": "Rovatti F34K150/2-CF",
+      "size": "F34K150/2-CF",
+      "article": "009685",
+      "type": "Clear liquids",
+      "curve": "Расчётная",
+      "rpm": 1450,
+      "rpm_estimated": true,
+      "dia": null,
+      "flange": "",
+      "motor": "Не указано",
+      "brand": "Rovatti",
+      "dn_in": null,
+      "power_max": null,
+      "in_stock": false,
+      "q_min": 0.0,
+      "q_max": 0.0,
+      "h_min": 0.0,
+      "h_max": 0.0,
+      "selectable": false,
+      "estimated": true,
+      "head_estimated_from_power": false,
+      "source": "https://aquaterra.pro/catalog/nasosy-i-nasosnye-stantsii/konsolnye-centrobezhnye-nasosy/nasos-rovatti-f34k150-2-cf/",
+      "wheel_type": "Двухступенчатый",
+      "curves_by_rpm": {},
+      "operating_zone": [],
+      "min_flow_q": 0.0,
+      "approximation": {
+        "design_q": 1,
+        "design_h": 1,
+        "base_rpm": 1450,
+        "rpm_values": [
+          1450
+        ],
+        "shutoff_head": 1.3,
+        "curve_q_max": 1,
+        "bep_q": 0.0,
+        "bep_eff": 75,
+        "npshr_base": 2,
+        "npshr_at_design": 7
+      },
+      "chart": {
+        "style": "simple",
+        "x_max": 100,
+        "h_max": 20,
+        "npshr_max": 15
+      }
+    },
+    {
+      "id": "018459",
+      "model": "Rovatti F34K150/2AM-CF",
+      "size": "F34K150/2AM-CF",
+      "article": "018459",
+      "type": "Clear liquids",
+      "curve": "Расчётная",
+      "rpm": 2900,
+      "rpm_estimated": true,
+      "dia": null,
+      "flange": "",
+      "motor": "140 kW",
+      "brand": "Rovatti",
+      "dn_in": null,
+      "power_max": 140.0,
+      "in_stock": true,
+      "q_min": 50.0,
+      "q_max": 315.0,
+      "h_min": 103.98,
+      "h_max": 140.38,
+      "selectable": true,
+      "estimated": true,
+      "head_estimated_from_power": true,
+      "source": "https://aquaterra.pro/catalog/nasosy-i-nasosnye-stantsii/konsolnye-centrobezhnye-nasosy/nasos-rovatti-f34k150-2am-cf/",
+      "wheel_type": "Двухступенчатый",
+      "curves_by_rpm": {},
+      "operating_zone": [
+        [
+          50.0,
+          103.98
+        ],
+        [
+          315.0,
+          103.98
+        ],
+        [
+          315.0,
+          140.38
+        ],
+        [
+          50.0,
+          140.38
+        ]
+      ],
+      "min_flow_q": 50.0,
+      "approximation": {
+        "design_q": 315.0,
+        "design_h": 103.98,
+        "base_rpm": 2900,
+        "rpm_values": [
+          2900
+        ],
+        "shutoff_head": 141.32,
+        "curve_q_max": 362.25,
+        "bep_q": 182.5,
+        "bep_eff": 75,
+        "npshr_base": 2,
+        "npshr_at_design": 7
+      },
+      "chart": {
+        "style": "simple",
+        "x_max": 400,
+        "h_max": 160,
+        "npshr_max": 15
+      }
+    },
+    {
+      "id": "aquaterra-33",
+      "model": "Rovatti F34K150/2E-CF",
+      "size": "F34K150/2E-CF",
+      "article": "",
+      "type": "Clear liquids",
+      "curve": "Расчётная",
+      "rpm": 2900,
+      "rpm_estimated": true,
+      "dia": null,
+      "flange": "",
+      "motor": "140 kW",
+      "brand": "Rovatti",
+      "dn_in": null,
+      "power_max": 140.0,
+      "in_stock": true,
+      "q_min": 50.0,
+      "q_max": 315.0,
+      "h_min": 103.98,
+      "h_max": 140.38,
+      "selectable": true,
+      "estimated": true,
+      "head_estimated_from_power": true,
+      "source": "https://aquaterra.pro/catalog/nasosy-i-nasosnye-stantsii/konsolnye-centrobezhnye-nasosy/nasos-rovatti-f34k150-2e-cf/",
+      "wheel_type": "Двухступенчатый",
+      "curves_by_rpm": {},
+      "operating_zone": [
+        [
+          50.0,
+          103.98
+        ],
+        [
+          315.0,
+          103.98
+        ],
+        [
+          315.0,
+          140.38
+        ],
+        [
+          50.0,
+          140.38
+        ]
+      ],
+      "min_flow_q": 50.0,
+      "approximation": {
+        "design_q": 315.0,
+        "design_h": 103.98,
+        "base_rpm": 2900,
+        "rpm_values": [
+          2900
+        ],
+        "shutoff_head": 141.32,
+        "curve_q_max": 362.25,
+        "bep_q": 182.5,
+        "bep_eff": 75,
+        "npshr_base": 2,
+        "npshr_at_design": 7
+      },
+      "chart": {
+        "style": "simple",
+        "x_max": 400,
+        "h_max": 160,
+        "npshr_max": 15
+      }
+    },
+    {
+      "id": "019912",
+      "model": "Rovatti F34K150/2F",
+      "size": "F34K150/2F",
+      "article": "019912",
+      "type": "Clear liquids",
+      "curve": "Расчётная",
+      "rpm": 2900,
+      "rpm_estimated": true,
+      "dia": null,
+      "flange": "",
+      "motor": "130 kW",
+      "brand": "Rovatti",
+      "dn_in": null,
+      "power_max": 130.0,
+      "in_stock": false,
+      "q_min": 50.0,
+      "q_max": 315.0,
+      "h_min": 96.56,
+      "h_max": 130.35,
+      "selectable": true,
+      "estimated": true,
+      "head_estimated_from_power": true,
+      "source": "https://aquaterra.pro/catalog/nasosy-i-nasosnye-stantsii/konsolnye-centrobezhnye-nasosy/nasos-rovatti-f34k150-2f/",
+      "wheel_type": "Двухступенчатый",
+      "curves_by_rpm": {},
+      "operating_zone": [
+        [
+          50.0,
+          96.56
+        ],
+        [
+          315.0,
+          96.56
+        ],
+        [
+          315.0,
+          130.35
+        ],
+        [
+          50.0,
+          130.35
+        ]
+      ],
+      "min_flow_q": 50.0,
+      "approximation": {
+        "design_q": 315.0,
+        "design_h": 96.56,
+        "base_rpm": 2900,
+        "rpm_values": [
+          2900
+        ],
+        "shutoff_head": 131.22,
+        "curve_q_max": 362.25,
+        "bep_q": 182.5,
+        "bep_eff": 75,
+        "npshr_base": 2,
+        "npshr_at_design": 7
+      },
+      "chart": {
+        "style": "simple",
+        "x_max": 400,
+        "h_max": 160,
+        "npshr_max": 15
+      }
+    },
+    {
+      "id": "aquaterra-35",
+      "model": "Rovatti F34K150/2F-CF",
+      "size": "F34K150/2F-CF",
+      "article": "",
+      "type": "Clear liquids",
+      "curve": "Расчётная",
+      "rpm": 2900,
+      "rpm_estimated": true,
+      "dia": null,
+      "flange": "",
+      "motor": "125 kW",
+      "brand": "Rovatti",
+      "dn_in": null,
+      "power_max": 125.0,
+      "in_stock": false,
+      "q_min": 84.0,
+      "q_max": 255.0,
+      "h_min": 107.04,
+      "h_max": 144.51,
+      "selectable": true,
+      "estimated": true,
+      "head_estimated_from_power": true,
+      "source": "https://aquaterra.pro/catalog/nasosy-i-nasosnye-stantsii/konsolnye-centrobezhnye-nasosy/nasos-rovatti-f34k150-2f-cf/",
+      "wheel_type": "Двухступенчатый",
+      "curves_by_rpm": {},
+      "operating_zone": [
+        [
+          84.0,
+          107.04
+        ],
+        [
+          255.0,
+          107.04
+        ],
+        [
+          255.0,
+          144.51
+        ],
+        [
+          84.0,
+          144.51
+        ]
+      ],
+      "min_flow_q": 84.0,
+      "approximation": {
+        "design_q": 255.0,
+        "design_h": 107.04,
+        "base_rpm": 2900,
+        "rpm_values": [
+          2900
+        ],
+        "shutoff_head": 149.07,
+        "curve_q_max": 293.25,
+        "bep_q": 169.5,
+        "bep_eff": 70.0,
+        "npshr_base": 2,
+        "npshr_at_design": 7
+      },
+      "chart": {
+        "style": "simple",
+        "x_max": 400,
+        "h_max": 180,
+        "npshr_max": 15
+      }
+    },
+    {
+      "id": "aquaterra-36",
+      "model": "Rovatti F34P150KH",
+      "size": "F34P150KH",
+      "article": "",
+      "type": "Clear liquids",
+      "curve": "Расчётная",
+      "rpm": 2900,
+      "rpm_estimated": true,
+      "dia": null,
+      "flange": "",
+      "motor": "90 kW",
+      "brand": "Rovatti",
+      "dn_in": null,
+      "power_max": 90.0,
+      "in_stock": false,
+      "q_min": 100.0,
+      "q_max": 280.0,
+      "h_min": 75.2,
+      "h_max": 101.52,
+      "selectable": true,
+      "estimated": true,
+      "head_estimated_from_power": true,
+      "source": "https://aquaterra.pro/catalog/nasosy-i-nasosnye-stantsii/konsolnye-centrobezhnye-nasosy/nasos-rovatti-f34p150kh/",
+      "wheel_type": "Одноступенчатый",
+      "curves_by_rpm": {},
+      "operating_zone": [
+        [
+          100.0,
+          75.2
+        ],
+        [
+          280.0,
+          75.2
+        ],
+        [
+          280.0,
+          101.52
+        ],
+        [
+          100.0,
+          101.52
+        ]
+      ],
+      "min_flow_q": 100.0,
+      "approximation": {
+        "design_q": 280.0,
+        "design_h": 75.2,
+        "base_rpm": 2900,
+        "rpm_values": [
+          2900
+        ],
+        "shutoff_head": 105.37,
+        "curve_q_max": 322.0,
+        "bep_q": 190.0,
+        "bep_eff": 75,
+        "npshr_base": 2,
+        "npshr_at_design": 7
+      },
+      "chart": {
+        "style": "simple",
+        "x_max": 400,
+        "h_max": 120,
+        "npshr_max": 15
+      }
+    },
+    {
+      "id": "aquaterra-37",
+      "model": "Rovatti F43K100H/3E",
+      "size": "F43K100H/3E",
+      "article": "",
+      "type": "Clear liquids",
+      "curve": "Расчётная",
+      "rpm": 2900,
+      "rpm_estimated": true,
+      "dia": null,
+      "flange": "",
+      "motor": "80 kW",
+      "brand": "Rovatti",
+      "dn_in": null,
+      "power_max": 80.0,
+      "in_stock": true,
+      "q_min": 40.0,
+      "q_max": 130.0,
+      "h_min": 143.98,
+      "h_max": 194.37,
+      "selectable": true,
+      "estimated": true,
+      "head_estimated_from_power": true,
+      "source": "https://aquaterra.pro/catalog/nasosy-i-nasosnye-stantsii/konsolnye-centrobezhnye-nasosy/nasos-rovatti-f43k100h-3e/",
+      "wheel_type": "Многоступенчатый",
+      "curves_by_rpm": {},
+      "operating_zone": [
+        [
+          40.0,
+          143.98
+        ],
+        [
+          130.0,
+          143.98
+        ],
+        [
+          130.0,
+          194.37
+        ],
+        [
+          40.0,
+          194.37
+        ]
+      ],
+      "min_flow_q": 40.0,
+      "approximation": {
+        "design_q": 130.0,
+        "design_h": 143.98,
+        "base_rpm": 2900,
+        "rpm_values": [
+          2900
+        ],
+        "shutoff_head": 199.64,
+        "curve_q_max": 149.5,
+        "bep_q": 85.0,
+        "bep_eff": 75,
+        "npshr_base": 2,
+        "npshr_at_design": 7
+      },
+      "chart": {
+        "style": "simple",
+        "x_max": 200,
+        "h_max": 220,
+        "npshr_max": 15
+      }
+    },
+    {
+      "id": "aquaterra-38",
+      "model": "Rovatti FN34SF100-400-E-TB-GG",
+      "size": "FN34SF100-400-E-TB-GG",
+      "article": "",
+      "type": "Clear liquids",
+      "curve": "Расчётная",
+      "rpm": 1450,
+      "rpm_estimated": true,
+      "dia": null,
+      "flange": "",
+      "motor": "110 kW",
+      "brand": "Rovatti",
+      "dn_in": null,
+      "power_max": 110.0,
+      "in_stock": true,
+      "q_min": 100.0,
+      "q_max": 400.0,
+      "h_min": 64.34,
+      "h_max": 86.86,
+      "selectable": true,
+      "estimated": true,
+      "head_estimated_from_power": true,
+      "source": "https://aquaterra.pro/catalog/nasosy-i-nasosnye-stantsii/konsolnye-centrobezhnye-nasosy/nasos-rovatti-fn34sf100-400-e-tb-gg/",
+      "wheel_type": "Одноступенчатый",
+      "curves_by_rpm": {},
+      "operating_zone": [
+        [
+          100.0,
+          64.34
+        ],
+        [
+          400.0,
+          64.34
+        ],
+        [
+          400.0,
+          86.86
+        ],
+        [
+          100.0,
+          86.86
+        ]
+      ],
+      "min_flow_q": 100.0,
+      "approximation": {
+        "design_q": 400.0,
+        "design_h": 64.34,
+        "base_rpm": 1450,
+        "rpm_values": [
+          1450
+        ],
+        "shutoff_head": 88.36,
+        "curve_q_max": 460.0,
+        "bep_q": 250.0,
+        "bep_eff": 75,
+        "npshr_base": 2,
+        "npshr_at_design": 7
+      },
+      "chart": {
+        "style": "simple",
+        "x_max": 500,
+        "h_max": 100,
+        "npshr_max": 15
+      }
+    },
+    {
+      "id": "aquaterra-39",
+      "model": "Rovatti FN34SF100-400-G-TB-GG",
+      "size": "FN34SF100-400-G-TB-GG",
+      "article": "",
+      "type": "Clear liquids",
+      "curve": "Расчётная",
+      "rpm": 1450,
+      "rpm_estimated": true,
+      "dia": null,
+      "flange": "",
+      "motor": "90 kW",
+      "brand": "Rovatti",
+      "dn_in": null,
+      "power_max": 90.0,
+      "in_stock": false,
+      "q_min": 100.0,
+      "q_max": 375.0,
+      "h_min": 56.15,
+      "h_max": 75.8,
+      "selectable": true,
+      "estimated": true,
+      "head_estimated_from_power": true,
+      "source": "https://aquaterra.pro/catalog/nasosy-i-nasosnye-stantsii/konsolnye-centrobezhnye-nasosy/nasos-rovatti-fn34sf100-400-g-tb-gg/",
+      "wheel_type": "Одноступенчатый",
+      "curves_by_rpm": {},
+      "operating_zone": [
+        [
+          100.0,
+          56.15
+        ],
+        [
+          375.0,
+          56.15
+        ],
+        [
+          375.0,
+          75.8
+        ],
+        [
+          100.0,
+          75.8
+        ]
+      ],
+      "min_flow_q": 100.0,
+      "approximation": {
+        "design_q": 375.0,
+        "design_h": 56.15,
+        "base_rpm": 1450,
+        "rpm_values": [
+          1450
+        ],
+        "shutoff_head": 77.3,
+        "curve_q_max": 431.25,
+        "bep_q": 237.5,
+        "bep_eff": 75,
+        "npshr_base": 2,
+        "npshr_at_design": 7
+      },
+      "chart": {
+        "style": "simple",
+        "x_max": 500,
+        "h_max": 100,
+        "npshr_max": 15
+      }
+    },
+    {
+      "id": "aquaterra-40",
+      "model": "Rovatti FN34SF125-315-E-TB-GG",
+      "size": "FN34SF125-315-E-TB-GG",
+      "article": "",
+      "type": "Clear liquids",
+      "curve": "Расчётная",
+      "rpm": 1450,
+      "rpm_estimated": true,
+      "dia": null,
+      "flange": "",
+      "motor": "80 kW",
+      "brand": "Rovatti",
+      "dn_in": null,
+      "power_max": 80.0,
+      "in_stock": false,
+      "q_min": 100.0,
+      "q_max": 500.0,
+      "h_min": 37.43,
+      "h_max": 50.54,
+      "selectable": true,
+      "estimated": true,
+      "head_estimated_from_power": true,
+      "source": "https://aquaterra.pro/catalog/nasosy-i-nasosnye-stantsii/konsolnye-centrobezhnye-nasosy/nasos-rovatti-fn34sf125-315-e-tb-gg/",
+      "wheel_type": "Одноступенчатый",
+      "curves_by_rpm": {},
+      "operating_zone": [
+        [
+          100.0,
+          37.43
+        ],
+        [
+          500.0,
+          37.43
+        ],
+        [
+          500.0,
+          50.54
+        ],
+        [
+          100.0,
+          50.54
+        ]
+      ],
+      "min_flow_q": 100.0,
+      "approximation": {
+        "design_q": 500.0,
+        "design_h": 37.43,
+        "base_rpm": 1450,
+        "rpm_values": [
+          1450
+        ],
+        "shutoff_head": 51.09,
+        "curve_q_max": 575.0,
+        "bep_q": 300.0,
+        "bep_eff": 75,
+        "npshr_base": 2,
+        "npshr_at_design": 7
+      },
+      "chart": {
+        "style": "simple",
+        "x_max": 600,
+        "h_max": 60,
+        "npshr_max": 15
+      }
+    },
+    {
+      "id": "aquaterra-41",
+      "model": "Rovatti FN34SF125-315-G-TB-GG",
+      "size": "FN34SF125-315-G-TB-GG",
+      "article": "",
+      "type": "Clear liquids",
+      "curve": "Расчётная",
+      "rpm": 1450,
+      "rpm_estimated": true,
+      "dia": null,
+      "flange": "",
+      "motor": "70 kW",
+      "brand": "Rovatti",
+      "dn_in": null,
+      "power_max": 70.0,
+      "in_stock": false,
+      "q_min": 100.0,
+      "q_max": 450.0,
+      "h_min": 36.39,
+      "h_max": 49.13,
+      "selectable": true,
+      "estimated": true,
+      "head_estimated_from_power": true,
+      "source": "https://aquaterra.pro/catalog/nasosy-i-nasosnye-stantsii/konsolnye-centrobezhnye-nasosy/nasos-rovatti-fn34sf125-315-g-tb-gg/",
+      "wheel_type": "Одноступенчатый",
+      "curves_by_rpm": {},
+      "operating_zone": [
+        [
+          100.0,
+          36.39
+        ],
+        [
+          450.0,
+          36.39
+        ],
+        [
+          450.0,
+          49.13
+        ],
+        [
+          100.0,
+          49.13
+        ]
+      ],
+      "min_flow_q": 100.0,
+      "approximation": {
+        "design_q": 450.0,
+        "design_h": 36.39,
+        "base_rpm": 1450,
+        "rpm_values": [
+          1450
+        ],
+        "shutoff_head": 49.79,
+        "curve_q_max": 517.5,
+        "bep_q": 275.0,
+        "bep_eff": 75,
+        "npshr_base": 2,
+        "npshr_at_design": 7
+      },
+      "chart": {
+        "style": "simple",
+        "x_max": 600,
+        "h_max": 60,
+        "npshr_max": 15
+      }
+    },
+    {
+      "id": "aquaterra-42",
+      "model": "Rovatti FN34SF125-400-E-TB-GG",
+      "size": "FN34SF125-400-E-TB-GG",
+      "article": "",
+      "type": "Clear liquids",
+      "curve": "Расчётная",
+      "rpm": 1450,
+      "rpm_estimated": true,
+      "dia": null,
+      "flange": "",
+      "motor": "110 kW",
+      "brand": "Rovatti",
+      "dn_in": null,
+      "power_max": 110.0,
+      "in_stock": false,
+      "q_min": 125.0,
+      "q_max": 575.0,
+      "h_min": 44.76,
+      "h_max": 60.42,
+      "selectable": true,
+      "estimated": true,
+      "head_estimated_from_power": true,
+      "source": "https://aquaterra.pro/catalog/nasosy-i-nasosnye-stantsii/konsolnye-centrobezhnye-nasosy/nasos-rovatti-fn34sf125-400-e-tb-gg/",
+      "wheel_type": "Одноступенчатый",
+      "curves_by_rpm": {},
+      "operating_zone": [
+        [
+          125.0,
+          44.76
+        ],
+        [
+          575.0,
+          44.76
+        ],
+        [
+          575.0,
+          60.42
+        ],
+        [
+          125.0,
+          60.42
+        ]
+      ],
+      "min_flow_q": 125.0,
+      "approximation": {
+        "design_q": 575.0,
+        "design_h": 44.76,
+        "base_rpm": 1450,
+        "rpm_values": [
+          1450
+        ],
+        "shutoff_head": 61.2,
+        "curve_q_max": 661.25,
+        "bep_q": 350.0,
+        "bep_eff": 75,
+        "npshr_base": 2,
+        "npshr_at_design": 7
+      },
+      "chart": {
+        "style": "simple",
+        "x_max": 700,
+        "h_max": 80,
+        "npshr_max": 15
+      }
+    },
+    {
+      "id": "aquaterra-43",
+      "model": "Rovatti FN34SF150-315E",
+      "size": "FN34SF150-315E",
+      "article": "",
+      "type": "Clear liquids",
+      "curve": "Расчётная",
+      "rpm": 1450,
+      "rpm_estimated": true,
+      "dia": null,
+      "flange": "",
+      "motor": "Не указано",
+      "brand": "Rovatti",
+      "dn_in": null,
+      "power_max": null,
+      "in_stock": true,
+      "q_min": 0.0,
+      "q_max": 0.0,
+      "h_min": 0.0,
+      "h_max": 0.0,
+      "selectable": false,
+      "estimated": true,
+      "head_estimated_from_power": false,
+      "source": "https://aquaterra.pro/catalog/nasosy-i-nasosnye-stantsii/konsolnye-centrobezhnye-nasosy/nasos-rovatti-fn34sf150-315e/",
+      "wheel_type": "",
+      "curves_by_rpm": {},
+      "operating_zone": [],
+      "min_flow_q": 0.0,
+      "approximation": {
+        "design_q": 1,
+        "design_h": 1,
+        "base_rpm": 1450,
+        "rpm_values": [
+          1450
+        ],
+        "shutoff_head": 1.3,
+        "curve_q_max": 1,
+        "bep_q": 0.0,
+        "bep_eff": 75,
+        "npshr_base": 2,
+        "npshr_at_design": 7
+      },
+      "chart": {
+        "style": "simple",
+        "x_max": 100,
+        "h_max": 20,
+        "npshr_max": 15
+      }
+    },
+    {
+      "id": "aquaterra-44",
+      "model": "Rovatti FN34SF150-400-F-TM-GG",
+      "size": "FN34SF150-400-F-TM-GG",
+      "article": "",
+      "type": "Clear liquids",
+      "curve": "Расчётная",
+      "rpm": 1450,
+      "rpm_estimated": true,
+      "dia": null,
+      "flange": "",
+      "motor": "150 kW",
+      "brand": "Rovatti",
+      "dn_in": null,
+      "power_max": 150.0,
+      "in_stock": false,
+      "q_min": 200.0,
+      "q_max": 700.0,
+      "h_min": 50.13,
+      "h_max": 67.68,
+      "selectable": true,
+      "estimated": true,
+      "head_estimated_from_power": true,
+      "source": "https://aquaterra.pro/catalog/nasosy-i-nasosnye-stantsii/konsolnye-centrobezhnye-nasosy/nasos-rovatti-fn34sf150-400-f-tm-gg/",
+      "wheel_type": "Одноступенчатый",
+      "curves_by_rpm": {},
+      "operating_zone": [
+        [
+          200.0,
+          50.13
+        ],
+        [
+          700.0,
+          50.13
+        ],
+        [
+          700.0,
+          67.68
+        ],
+        [
+          200.0,
+          67.68
+        ]
+      ],
+      "min_flow_q": 200.0,
+      "approximation": {
+        "design_q": 700.0,
+        "design_h": 50.13,
+        "base_rpm": 1450,
+        "rpm_values": [
+          1450
+        ],
+        "shutoff_head": 69.24,
+        "curve_q_max": 805.0,
+        "bep_q": 450.0,
+        "bep_eff": 75,
+        "npshr_base": 2,
+        "npshr_at_design": 7
+      },
+      "chart": {
+        "style": "simple",
+        "x_max": 900,
+        "h_max": 80,
+        "npshr_max": 15
+      }
+    },
+    {
+      "id": "10272320",
+      "model": "Rovatti FS34P150KAM",
+      "size": "FS34P150KAM",
+      "article": "10272320",
+      "type": "Clear liquids",
+      "curve": "Расчётная",
+      "rpm": 2900,
+      "rpm_estimated": true,
+      "dia": null,
+      "flange": "",
+      "motor": "90 kW",
+      "brand": "Rovatti",
+      "dn_in": null,
+      "power_max": 90.0,
+      "in_stock": true,
+      "q_min": 150.0,
+      "q_max": 300.0,
+      "h_min": 70.19,
+      "h_max": 94.75,
+      "selectable": true,
+      "estimated": true,
+      "head_estimated_from_power": true,
+      "source": "https://aquaterra.pro/catalog/nasosy-i-nasosnye-stantsii/konsolnye-centrobezhnye-nasosy/nasos-rovatti-fs34p150kam/",
+      "wheel_type": "Одноступенчатый",
+      "curves_by_rpm": {},
+      "operating_zone": [
+        [
+          150.0,
+          70.19
+        ],
+        [
+          300.0,
+          70.19
+        ],
+        [
+          300.0,
+          94.75
+        ],
+        [
+          150.0,
+          94.75
+        ]
+      ],
+      "min_flow_q": 150.0,
+      "approximation": {
+        "design_q": 300.0,
+        "design_h": 70.19,
+        "base_rpm": 2900,
+        "rpm_values": [
+          2900
+        ],
+        "shutoff_head": 102.94,
+        "curve_q_max": 345.0,
+        "bep_q": 225.0,
+        "bep_eff": 75,
+        "npshr_base": 2,
+        "npshr_at_design": 7
+      },
+      "chart": {
+        "style": "simple",
+        "x_max": 400,
+        "h_max": 120,
+        "npshr_max": 15
+      }
+    },
+    {
+      "id": "aquaterra-46",
+      "model": "Rovatti S3K100/3E",
+      "size": "S3K100/3E",
+      "article": "",
+      "type": "Clear liquids",
+      "curve": "Расчётная",
+      "rpm": 1450,
+      "rpm_estimated": true,
+      "dia": null,
+      "flange": "",
+      "motor": "Не указано",
+      "brand": "Rovatti",
+      "dn_in": null,
+      "power_max": null,
+      "in_stock": false,
+      "q_min": 0.0,
+      "q_max": 0.0,
+      "h_min": 0.0,
+      "h_max": 0.0,
+      "selectable": false,
+      "estimated": true,
+      "head_estimated_from_power": false,
+      "source": "https://aquaterra.pro/catalog/nasosy-i-nasosnye-stantsii/konsolnye-centrobezhnye-nasosy/nasos-rovatti-s3k100-3e/",
+      "wheel_type": "",
+      "curves_by_rpm": {},
+      "operating_zone": [],
+      "min_flow_q": 0.0,
+      "approximation": {
+        "design_q": 1,
+        "design_h": 1,
+        "base_rpm": 1450,
+        "rpm_values": [
+          1450
+        ],
+        "shutoff_head": 1.3,
+        "curve_q_max": 1,
+        "bep_q": 0.0,
+        "bep_eff": 75,
+        "npshr_base": 2,
+        "npshr_at_design": 7
+      },
+      "chart": {
+        "style": "simple",
+        "x_max": 100,
+        "h_max": 20,
+        "npshr_max": 15
+      }
+    },
+    {
+      "id": "aquaterra-47",
+      "model": "Rovatti S4K125/2E",
+      "size": "S4K125/2E",
+      "article": "",
+      "type": "Clear liquids",
+      "curve": "Расчётная",
+      "rpm": 2900,
+      "rpm_estimated": true,
+      "dia": null,
+      "flange": "",
+      "motor": "110 kW",
+      "brand": "Rovatti",
+      "dn_in": null,
+      "power_max": 110.0,
+      "in_stock": false,
+      "q_min": 40.0,
+      "q_max": 230.0,
+      "h_min": 111.9,
+      "h_max": 151.06,
+      "selectable": true,
+      "estimated": true,
+      "head_estimated_from_power": true,
+      "source": "https://aquaterra.pro/catalog/nasosy-i-nasosnye-stantsii/konsolnye-centrobezhnye-nasosy/nasos-rovatti-s4k125-2e/",
+      "wheel_type": "Двухступенчатый",
+      "curves_by_rpm": {},
+      "operating_zone": [
+        [
+          40.0,
+          111.9
+        ],
+        [
+          230.0,
+          111.9
+        ],
+        [
+          230.0,
+          151.06
+        ],
+        [
+          40.0,
+          151.06
+        ]
+      ],
+      "min_flow_q": 40.0,
+      "approximation": {
+        "design_q": 230.0,
+        "design_h": 111.9,
+        "base_rpm": 2900,
+        "rpm_values": [
+          2900
+        ],
+        "shutoff_head": 152.28,
+        "curve_q_max": 264.5,
+        "bep_q": 135.0,
+        "bep_eff": 75,
+        "npshr_base": 2,
+        "npshr_at_design": 7
+      },
+      "chart": {
+        "style": "simple",
+        "x_max": 300,
+        "h_max": 180,
+        "npshr_max": 15
+      }
+    },
+    {
+      "id": "aquaterra-48",
+      "model": "Rovatti S4K125/2E-CF",
+      "size": "S4K125/2E-CF",
+      "article": "",
+      "type": "Clear liquids",
+      "curve": "Расчётная",
+      "rpm": 2900,
+      "rpm_estimated": true,
+      "dia": null,
+      "flange": "",
+      "motor": "110 kW",
+      "brand": "Rovatti",
+      "dn_in": null,
+      "power_max": 110.0,
+      "in_stock": false,
+      "q_min": 40.0,
+      "q_max": 230.0,
+      "h_min": 111.9,
+      "h_max": 151.06,
+      "selectable": true,
+      "estimated": true,
+      "head_estimated_from_power": true,
+      "source": "https://aquaterra.pro/catalog/nasosy-i-nasosnye-stantsii/konsolnye-centrobezhnye-nasosy/nasos-rovatti-s4k125-2e-cf/",
+      "wheel_type": "Двухступенчатый",
+      "curves_by_rpm": {},
+      "operating_zone": [
+        [
+          40.0,
+          111.9
+        ],
+        [
+          230.0,
+          111.9
+        ],
+        [
+          230.0,
+          151.06
+        ],
+        [
+          40.0,
+          151.06
+        ]
+      ],
+      "min_flow_q": 40.0,
+      "approximation": {
+        "design_q": 230.0,
+        "design_h": 111.9,
+        "base_rpm": 2900,
+        "rpm_values": [
+          2900
+        ],
+        "shutoff_head": 152.28,
+        "curve_q_max": 264.5,
+        "bep_q": 135.0,
+        "bep_eff": 75,
+        "npshr_base": 2,
+        "npshr_at_design": 7
+      },
+      "chart": {
+        "style": "simple",
+        "x_max": 300,
+        "h_max": 180,
+        "npshr_max": 15
+      }
+    },
+    {
+      "id": "aquaterra-49",
+      "model": "Rovatti S4K150/2AM-CF",
+      "size": "S4K150/2AM-CF",
+      "article": "",
+      "type": "Clear liquids",
+      "curve": "Расчётная",
+      "rpm": 2900,
+      "rpm_estimated": true,
+      "dia": null,
+      "flange": "",
+      "motor": "103 kW",
+      "brand": "Rovatti",
+      "dn_in": null,
+      "power_max": 103.0,
+      "in_stock": true,
+      "q_min": 90.0,
+      "q_max": 280.0,
+      "h_min": 86.06,
+      "h_max": 116.19,
+      "selectable": true,
+      "estimated": true,
+      "head_estimated_from_power": true,
+      "source": "https://aquaterra.pro/catalog/nasosy-i-nasosnye-stantsii/konsolnye-centrobezhnye-nasosy/nasos-rovatti-s4k150-2am-cf/",
+      "wheel_type": "Двухступенчатый",
+      "curves_by_rpm": {},
+      "operating_zone": [
+        [
+          90.0,
+          86.06
+        ],
+        [
+          280.0,
+          86.06
+        ],
+        [
+          280.0,
+          116.19
+        ],
+        [
+          90.0,
+          116.19
+        ]
+      ],
+      "min_flow_q": 90.0,
+      "approximation": {
+        "design_q": 280.0,
+        "design_h": 86.06,
+        "base_rpm": 2900,
+        "rpm_values": [
+          2900
+        ],
+        "shutoff_head": 119.66,
+        "curve_q_max": 322.0,
+        "bep_q": 185.0,
+        "bep_eff": 75,
+        "npshr_base": 2,
+        "npshr_at_design": 7
+      },
+      "chart": {
+        "style": "simple",
+        "x_max": 400,
+        "h_max": 140,
+        "npshr_max": 15
+      }
+    },
+    {
+      "id": "aquaterra-50",
+      "model": "Rovatti S4K150/2E-CF",
+      "size": "S4K150/2E-CF",
+      "article": "",
+      "type": "Clear liquids",
+      "curve": "Расчётная",
+      "rpm": 2900,
+      "rpm_estimated": true,
+      "dia": null,
+      "flange": "",
+      "motor": "150 kW",
+      "brand": "Rovatti",
+      "dn_in": null,
+      "power_max": 150.0,
+      "in_stock": false,
+      "q_min": 90.0,
+      "q_max": 310.0,
+      "h_min": 113.21,
+      "h_max": 152.83,
+      "selectable": true,
+      "estimated": true,
+      "head_estimated_from_power": true,
+      "source": "https://aquaterra.pro/catalog/nasosy-i-nasosnye-stantsii/konsolnye-centrobezhnye-nasosy/nasos-rovatti-s4k150-2e-cf/",
+      "wheel_type": "Двухступенчатый",
+      "curves_by_rpm": {},
+      "operating_zone": [
+        [
+          90.0,
+          113.21
+        ],
+        [
+          310.0,
+          113.21
+        ],
+        [
+          310.0,
+          152.83
+        ],
+        [
+          90.0,
+          152.83
+        ]
+      ],
+      "min_flow_q": 90.0,
+      "approximation": {
+        "design_q": 310.0,
+        "design_h": 113.21,
+        "base_rpm": 2900,
+        "rpm_values": [
+          2900
+        ],
+        "shutoff_head": 156.48,
+        "curve_q_max": 356.5,
+        "bep_q": 200.0,
+        "bep_eff": 75,
+        "npshr_base": 2,
+        "npshr_at_design": 7
+      },
+      "chart": {
+        "style": "simple",
+        "x_max": 400,
+        "h_max": 180,
+        "npshr_max": 15
+      }
+    },
+    {
+      "id": "SN3E",
+      "model": "Rovatti SN3E 80-200-E-GR-TM-SS",
+      "size": "SN3E 80-200-E-GR-TM-SS",
+      "article": "SN3E",
+      "type": "Clear liquids",
+      "curve": "Расчётная",
+      "rpm": 2900,
+      "rpm_estimated": true,
+      "dia": null,
+      "flange": "",
+      "motor": "37 kW",
+      "brand": "Rovatti",
+      "dn_in": null,
+      "power_max": 37.0,
+      "in_stock": true,
+      "q_min": 24.0,
+      "q_max": 220.0,
+      "h_min": 39.35,
+      "h_max": 53.12,
+      "selectable": true,
+      "estimated": true,
+      "head_estimated_from_power": true,
+      "source": "https://aquaterra.pro/catalog/nasosy-i-nasosnye-stantsii/konsolnye-centrobezhnye-nasosy/nasos-rovatti-sn3e-80-200-e-gr-tm-ss/",
+      "wheel_type": "Одноступенчатый",
+      "curves_by_rpm": {},
+      "operating_zone": [
+        [
+          24.0,
+          39.35
+        ],
+        [
+          220.0,
+          39.35
+        ],
+        [
+          220.0,
+          53.12
+        ],
+        [
+          24.0,
+          53.12
+        ]
+      ],
+      "min_flow_q": 24.0,
+      "approximation": {
+        "design_q": 220.0,
+        "design_h": 39.35,
+        "base_rpm": 2900,
+        "rpm_values": [
+          2900
+        ],
+        "shutoff_head": 53.29,
+        "curve_q_max": 253.0,
+        "bep_q": 122.0,
+        "bep_eff": 75,
+        "npshr_base": 2,
+        "npshr_at_design": 7
+      },
+      "chart": {
+        "style": "simple",
+        "x_max": 300,
+        "h_max": 60,
+        "npshr_max": 15
+      }
+    },
+    {
+      "id": "aquaterra-52",
+      "model": "Rovatti SN3E 80-200-G-GR-TM-SS",
+      "size": "SN3E 80-200-G-GR-TM-SS",
+      "article": "",
+      "type": "Clear liquids",
+      "curve": "Расчётная",
+      "rpm": 2900,
+      "rpm_estimated": true,
+      "dia": null,
+      "flange": "",
+      "motor": "37 kW",
+      "brand": "Rovatti",
+      "dn_in": null,
+      "power_max": 37.0,
+      "in_stock": false,
+      "q_min": 24.0,
+      "q_max": 220.0,
+      "h_min": 39.35,
+      "h_max": 53.12,
+      "selectable": true,
+      "estimated": true,
+      "head_estimated_from_power": true,
+      "source": "https://aquaterra.pro/catalog/nasosy-i-nasosnye-stantsii/konsolnye-centrobezhnye-nasosy/nasos-rovatti-sn3e-80-200-g-gr-tm-ss/",
+      "wheel_type": "Одноступенчатый",
+      "curves_by_rpm": {},
+      "operating_zone": [
+        [
+          24.0,
+          39.35
+        ],
+        [
+          220.0,
+          39.35
+        ],
+        [
+          220.0,
+          53.12
+        ],
+        [
+          24.0,
+          53.12
+        ]
+      ],
+      "min_flow_q": 24.0,
+      "approximation": {
+        "design_q": 220.0,
+        "design_h": 39.35,
+        "base_rpm": 2900,
+        "rpm_values": [
+          2900
+        ],
+        "shutoff_head": 53.29,
+        "curve_q_max": 253.0,
+        "bep_q": 122.0,
+        "bep_eff": 75,
+        "npshr_base": 2,
+        "npshr_at_design": 7
+      },
+      "chart": {
+        "style": "simple",
+        "x_max": 300,
+        "h_max": 60,
+        "npshr_max": 15
+      }
+    },
+    {
+      "id": "aquaterra-53",
+      "model": "Rovatti SN3E 80-250-E-GR-TM-SS",
+      "size": "SN3E 80-250-E-GR-TM-SS",
+      "article": "",
+      "type": "Clear liquids",
+      "curve": "Расчётная",
+      "rpm": 2900,
+      "rpm_estimated": true,
+      "dia": null,
+      "flange": "",
+      "motor": "90 kW",
+      "brand": "Rovatti",
+      "dn_in": null,
+      "power_max": 90.0,
+      "in_stock": true,
+      "q_min": 40.0,
+      "q_max": 260.0,
+      "h_min": 80.99,
+      "h_max": 109.33,
+      "selectable": true,
+      "estimated": true,
+      "head_estimated_from_power": true,
+      "source": "https://aquaterra.pro/catalog/nasosy-i-nasosnye-stantsii/konsolnye-centrobezhnye-nasosy/nasos-rovatti-sn3e-80-250-e-gr-tm-ss/",
+      "wheel_type": "Одноступенчатый",
+      "curves_by_rpm": {},
+      "operating_zone": [
+        [
+          40.0,
+          80.99
+        ],
+        [
+          260.0,
+          80.99
+        ],
+        [
+          260.0,
+          109.33
+        ],
+        [
+          40.0,
+          109.33
+        ]
+      ],
+      "min_flow_q": 40.0,
+      "approximation": {
+        "design_q": 260.0,
+        "design_h": 80.99,
+        "base_rpm": 2900,
+        "rpm_values": [
+          2900
+        ],
+        "shutoff_head": 110.02,
+        "curve_q_max": 299.0,
+        "bep_q": 150.0,
+        "bep_eff": 75,
+        "npshr_base": 2,
+        "npshr_at_design": 7
+      },
+      "chart": {
+        "style": "simple",
+        "x_max": 400,
+        "h_max": 140,
+        "npshr_max": 15
+      }
+    },
+    {
+      "id": "aquaterra-54",
+      "model": "Rovatti SN3E 80-250-G-GR-TM-SS",
+      "size": "SN3E 80-250-G-GR-TM-SS",
+      "article": "",
+      "type": "Clear liquids",
+      "curve": "Расчётная",
+      "rpm": 2900,
+      "rpm_estimated": true,
+      "dia": null,
+      "flange": "",
+      "motor": "90 kW",
+      "brand": "Rovatti",
+      "dn_in": null,
+      "power_max": 90.0,
+      "in_stock": false,
+      "q_min": 40.0,
+      "q_max": 240.0,
+      "h_min": 87.74,
+      "h_max": 118.44,
+      "selectable": true,
+      "estimated": true,
+      "head_estimated_from_power": true,
+      "source": "https://aquaterra.pro/catalog/nasosy-i-nasosnye-stantsii/konsolnye-centrobezhnye-nasosy/nasos-rovatti-sn3e-80-250-g-gr-tm-ss/",
+      "wheel_type": "Одноступенчатый",
+      "curves_by_rpm": {},
+      "operating_zone": [
+        [
+          40.0,
+          87.74
+        ],
+        [
+          240.0,
+          87.74
+        ],
+        [
+          240.0,
+          118.44
+        ],
+        [
+          40.0,
+          118.44
+        ]
+      ],
+      "min_flow_q": 40.0,
+      "approximation": {
+        "design_q": 240.0,
+        "design_h": 87.74,
+        "base_rpm": 2900,
+        "rpm_values": [
+          2900
+        ],
+        "shutoff_head": 119.32,
+        "curve_q_max": 276.0,
+        "bep_q": 140.0,
+        "bep_eff": 75,
+        "npshr_base": 2,
+        "npshr_at_design": 7
+      },
+      "chart": {
+        "style": "simple",
+        "x_max": 300,
+        "h_max": 140,
+        "npshr_max": 15
+      }
+    },
+    {
+      "id": "aquaterra-55",
+      "model": "Rovatti SN4E 150-400E-1",
+      "size": "SN4E 150-400E-1",
+      "article": "",
+      "type": "Clear liquids",
+      "curve": "Расчётная",
+      "rpm": 1450,
+      "rpm_estimated": true,
+      "dia": null,
+      "flange": "",
+      "motor": "Не указано",
+      "brand": "Rovatti",
+      "dn_in": null,
+      "power_max": null,
+      "in_stock": false,
+      "q_min": 0.0,
+      "q_max": 0.0,
+      "h_min": 0.0,
+      "h_max": 0.0,
+      "selectable": false,
+      "estimated": true,
+      "head_estimated_from_power": false,
+      "source": "https://aquaterra.pro/catalog/nasosy-i-nasosnye-stantsii/konsolnye-centrobezhnye-nasosy/nasos-rovatti-sn4e-150-400e-1/",
+      "wheel_type": "",
+      "curves_by_rpm": {},
+      "operating_zone": [],
+      "min_flow_q": 0.0,
+      "approximation": {
+        "design_q": 1,
+        "design_h": 1,
+        "base_rpm": 1450,
+        "rpm_values": [
+          1450
+        ],
+        "shutoff_head": 1.3,
+        "curve_q_max": 1,
+        "bep_q": 0.0,
+        "bep_eff": 75,
+        "npshr_base": 2,
+        "npshr_at_design": 7
+      },
+      "chart": {
+        "style": "simple",
+        "x_max": 100,
+        "h_max": 20,
+        "npshr_max": 15
+      }
+    },
+    {
+      "id": "aquaterra-56",
+      "model": "Rovatti SN4E 150-400E-OB-TB-GG",
+      "size": "SN4E 150-400E-OB-TB-GG",
+      "article": "",
+      "type": "Clear liquids",
+      "curve": "Расчётная",
+      "rpm": 1450,
+      "rpm_estimated": true,
+      "dia": null,
+      "flange": "",
+      "motor": "98 kW",
+      "brand": "Rovatti",
+      "dn_in": null,
+      "power_max": 98.0,
+      "in_stock": true,
+      "q_min": 180.0,
+      "q_max": 550.0,
+      "h_min": 41.69,
+      "h_max": 56.28,
+      "selectable": true,
+      "estimated": true,
+      "head_estimated_from_power": true,
+      "source": "https://aquaterra.pro/catalog/nasosy-i-nasosnye-stantsii/konsolnye-centrobezhnye-nasosy/nasos-rovatti-sn4e-150-400e-ob-tb-gg/",
+      "wheel_type": "Одноступенчатый",
+      "curves_by_rpm": {},
+      "operating_zone": [
+        [
+          180.0,
+          41.69
+        ],
+        [
+          550.0,
+          41.69
+        ],
+        [
+          550.0,
+          56.28
+        ],
+        [
+          180.0,
+          56.28
+        ]
+      ],
+      "min_flow_q": 180.0,
+      "approximation": {
+        "design_q": 550.0,
+        "design_h": 41.69,
+        "base_rpm": 1450,
+        "rpm_values": [
+          1450
+        ],
+        "shutoff_head": 58.03,
+        "curve_q_max": 632.5,
+        "bep_q": 365.0,
+        "bep_eff": 75,
+        "npshr_base": 2,
+        "npshr_at_design": 7
+      },
+      "chart": {
+        "style": "simple",
+        "x_max": 700,
+        "h_max": 80,
+        "npshr_max": 15
+      }
+    },
+    {
+      "id": "aquaterra-57",
+      "model": "Rovatti SN4E150-315-F-OB-TM-GG",
+      "size": "SN4E150-315-F-OB-TM-GG",
+      "article": "",
+      "type": "Clear liquids",
+      "curve": "Расчётная",
+      "rpm": 1450,
+      "rpm_estimated": true,
+      "dia": null,
+      "flange": "",
+      "motor": "75 kW",
+      "brand": "Rovatti",
+      "dn_in": null,
+      "power_max": 75.0,
+      "in_stock": false,
+      "q_min": 125.0,
+      "q_max": 500.0,
+      "h_min": 35.09,
+      "h_max": 47.38,
+      "selectable": true,
+      "estimated": true,
+      "head_estimated_from_power": true,
+      "source": "https://aquaterra.pro/catalog/nasosy-i-nasosnye-stantsii/konsolnye-centrobezhnye-nasosy/nasos-rovatti-sn4e150-315-f-ob-tm-gg/",
+      "wheel_type": "Одноступенчатый",
+      "curves_by_rpm": {},
+      "operating_zone": [
+        [
+          125.0,
+          35.09
+        ],
+        [
+          500.0,
+          35.09
+        ],
+        [
+          500.0,
+          47.38
+        ],
+        [
+          125.0,
+          47.38
+        ]
+      ],
+      "min_flow_q": 125.0,
+      "approximation": {
+        "design_q": 500.0,
+        "design_h": 35.09,
+        "base_rpm": 1450,
+        "rpm_values": [
+          1450
+        ],
+        "shutoff_head": 48.2,
+        "curve_q_max": 575.0,
+        "bep_q": 312.5,
+        "bep_eff": 75,
+        "npshr_base": 2,
+        "npshr_at_design": 7
+      },
+      "chart": {
+        "style": "simple",
+        "x_max": 600,
+        "h_max": 60,
+        "npshr_max": 15
+      }
+    },
+    {
+      "id": "aquaterra-58",
+      "model": "Rovatti SN4ECF 125-400E-OB-TM-GG",
+      "size": "SN4ECF 125-400E-OB-TM-GG",
+      "article": "",
+      "type": "Clear liquids",
+      "curve": "Расчётная",
+      "rpm": 1450,
+      "rpm_estimated": true,
+      "dia": null,
+      "flange": "",
+      "motor": "Не указано",
+      "brand": "Rovatti",
+      "dn_in": null,
+      "power_max": null,
+      "in_stock": false,
+      "q_min": 0.0,
+      "q_max": 0.0,
+      "h_min": 0.0,
+      "h_max": 0.0,
+      "selectable": false,
+      "estimated": true,
+      "head_estimated_from_power": false,
+      "source": "https://aquaterra.pro/catalog/nasosy-i-nasosnye-stantsii/konsolnye-centrobezhnye-nasosy/nasos-rovatti-sn4ecf-125-400e-ob-tm-gg/",
+      "wheel_type": "",
+      "curves_by_rpm": {},
+      "operating_zone": [],
+      "min_flow_q": 0.0,
+      "approximation": {
+        "design_q": 1,
+        "design_h": 1,
+        "base_rpm": 1450,
+        "rpm_values": [
+          1450
+        ],
+        "shutoff_head": 1.3,
+        "curve_q_max": 1,
+        "bep_q": 0.0,
+        "bep_eff": 75,
+        "npshr_base": 2,
+        "npshr_at_design": 7
+      },
+      "chart": {
+        "style": "simple",
+        "x_max": 100,
+        "h_max": 20,
+        "npshr_max": 15
+      }
+    },
+    {
+      "id": "aquaterra-59",
+      "model": "Rovatti SN4ECF 150-400E-OB-TM-GG",
+      "size": "SN4ECF 150-400E-OB-TM-GG",
+      "article": "",
+      "type": "Clear liquids",
+      "curve": "Расчётная",
+      "rpm": 1450,
+      "rpm_estimated": true,
+      "dia": null,
+      "flange": "",
+      "motor": "98 kW",
+      "brand": "Rovatti",
+      "dn_in": null,
+      "power_max": 98.0,
+      "in_stock": false,
+      "q_min": 180.0,
+      "q_max": 550.0,
+      "h_min": 41.69,
+      "h_max": 56.28,
+      "selectable": true,
+      "estimated": true,
+      "head_estimated_from_power": true,
+      "source": "https://aquaterra.pro/catalog/nasosy-i-nasosnye-stantsii/konsolnye-centrobezhnye-nasosy/nasos-rovatti-sn4ecf-150-400e-ob-tm-gg/",
+      "wheel_type": "Одноступенчатый",
+      "curves_by_rpm": {},
+      "operating_zone": [
+        [
+          180.0,
+          41.69
+        ],
+        [
+          550.0,
+          41.69
+        ],
+        [
+          550.0,
+          56.28
+        ],
+        [
+          180.0,
+          56.28
+        ]
+      ],
+      "min_flow_q": 180.0,
+      "approximation": {
+        "design_q": 550.0,
+        "design_h": 41.69,
+        "base_rpm": 1450,
+        "rpm_values": [
+          1450
+        ],
+        "shutoff_head": 58.03,
+        "curve_q_max": 632.5,
+        "bep_q": 365.0,
+        "bep_eff": 75,
+        "npshr_base": 2,
+        "npshr_at_design": 7
+      },
+      "chart": {
+        "style": "simple",
+        "x_max": 700,
+        "h_max": 80,
+        "npshr_max": 15
+      }
+    },
+    {
+      "id": "aquaterra-60",
+      "model": "Rovatti SN5E 200-400-F-O-B-TM-GG",
+      "size": "SN5E 200-400-F-O-B-TM-GG",
+      "article": "",
+      "type": "Clear liquids",
+      "curve": "Расчётная",
+      "rpm": 1450,
+      "rpm_estimated": true,
+      "dia": null,
+      "flange": "",
+      "motor": "160 kW",
+      "brand": "Rovatti",
+      "dn_in": null,
+      "power_max": 160.0,
+      "in_stock": false,
+      "q_min": 250.0,
+      "q_max": 850.0,
+      "h_min": 44.04,
+      "h_max": 59.45,
+      "selectable": true,
+      "estimated": true,
+      "head_estimated_from_power": true,
+      "source": "https://aquaterra.pro/catalog/nasosy-i-nasosnye-stantsii/konsolnye-centrobezhnye-nasosy/nasos-rovatti-sn5e-200-400-f-o-b-tm-gg/",
+      "wheel_type": "Одноступенчатый",
+      "curves_by_rpm": {},
+      "operating_zone": [
+        [
+          250.0,
+          44.04
+        ],
+        [
+          850.0,
+          44.04
+        ],
+        [
+          850.0,
+          59.45
+        ],
+        [
+          250.0,
+          59.45
+        ]
+      ],
+      "min_flow_q": 250.0,
+      "approximation": {
+        "design_q": 850.0,
+        "design_h": 44.04,
+        "base_rpm": 1450,
+        "rpm_values": [
+          1450
+        ],
+        "shutoff_head": 60.91,
+        "curve_q_max": 977.5,
+        "bep_q": 550.0,
+        "bep_eff": 75,
+        "npshr_base": 2,
+        "npshr_at_design": 7
+      },
+      "chart": {
+        "style": "simple",
+        "x_max": 1100,
+        "h_max": 80,
+        "npshr_max": 15
+      }
+    },
+    {
+      "id": "aquaterra-61",
+      "model": "Rovatti SN5E150-500-E-OB-TB-GG",
+      "size": "SN5E150-500-E-OB-TB-GG",
+      "article": "",
+      "type": "Clear liquids",
+      "curve": "Расчётная",
+      "rpm": 1450,
+      "rpm_estimated": true,
+      "dia": null,
+      "flange": "",
+      "motor": "140 kW",
+      "brand": "Rovatti",
+      "dn_in": null,
+      "power_max": 140.0,
+      "in_stock": false,
+      "q_min": 180.0,
+      "q_max": 550.0,
+      "h_min": 59.55,
+      "h_max": 80.4,
+      "selectable": true,
+      "estimated": true,
+      "head_estimated_from_power": true,
+      "source": "https://aquaterra.pro/catalog/nasosy-i-nasosnye-stantsii/konsolnye-centrobezhnye-nasosy/nasos-rovatti-sn5e150-500-e-ob-tb-gg/",
+      "wheel_type": "Одноступенчатый",
+      "curves_by_rpm": {},
+      "operating_zone": [
+        [
+          180.0,
+          59.55
+        ],
+        [
+          550.0,
+          59.55
+        ],
+        [
+          550.0,
+          80.4
+        ],
+        [
+          180.0,
+          80.4
+        ]
+      ],
+      "min_flow_q": 180.0,
+      "approximation": {
+        "design_q": 550.0,
+        "design_h": 59.55,
+        "base_rpm": 1450,
+        "rpm_values": [
+          1450
+        ],
+        "shutoff_head": 82.9,
+        "curve_q_max": 632.5,
+        "bep_q": 365.0,
+        "bep_eff": 75,
+        "npshr_base": 2,
+        "npshr_at_design": 7
+      },
+      "chart": {
+        "style": "simple",
+        "x_max": 700,
+        "h_max": 100,
+        "npshr_max": 15
+      }
+    },
+    {
+      "id": "aquaterra-62",
+      "model": "Rovatti T2-50E-TW",
+      "size": "T2-50E-TW",
+      "article": "",
+      "type": "Clear liquids",
+      "curve": "Расчётная",
+      "rpm": 2900,
+      "rpm_estimated": true,
+      "dia": null,
+      "flange": "",
+      "motor": "29 kW",
+      "brand": "Rovatti",
+      "dn_in": null,
+      "power_max": 29.0,
+      "in_stock": false,
+      "q_min": 25.0,
+      "q_max": 70.0,
+      "h_min": 96.93,
+      "h_max": 130.85,
+      "selectable": true,
+      "estimated": true,
+      "head_estimated_from_power": true,
+      "source": "https://aquaterra.pro/catalog/nasosy-i-nasosnye-stantsii/konsolnye-centrobezhnye-nasosy/nasos-rovatti-t2-50e-tw/",
+      "wheel_type": "Одноступенчатый",
+      "curves_by_rpm": {},
+      "operating_zone": [
+        [
+          25.0,
+          96.93
+        ],
+        [
+          70.0,
+          96.93
+        ],
+        [
+          70.0,
+          130.85
+        ],
+        [
+          25.0,
+          130.85
+        ]
+      ],
+      "min_flow_q": 25.0,
+      "approximation": {
+        "design_q": 70.0,
+        "design_h": 96.93,
+        "base_rpm": 2900,
+        "rpm_values": [
+          2900
+        ],
+        "shutoff_head": 135.81,
+        "curve_q_max": 80.5,
+        "bep_q": 47.5,
+        "bep_eff": 75,
+        "npshr_base": 2,
+        "npshr_at_design": 7
+      },
+      "chart": {
+        "style": "simple",
+        "x_max": 100,
+        "h_max": 160,
+        "npshr_max": 15
+      }
+    },
+    {
+      "id": "aquaterra-63",
+      "model": "V-Pump EA125/50 CI-BR85-SS-GP",
+      "size": "EA125/50 CI-BR85-SS-GP",
+      "article": "",
+      "type": "Clear liquids",
+      "curve": "Расчётная",
+      "rpm": 1450,
+      "rpm_estimated": true,
+      "dia": null,
+      "flange": "",
+      "motor": "Не указано",
+      "brand": "V-Pump",
+      "dn_in": null,
+      "power_max": null,
+      "in_stock": true,
+      "q_min": 0.0,
+      "q_max": 0.0,
+      "h_min": 0.0,
+      "h_max": 0.0,
+      "selectable": false,
+      "estimated": true,
+      "head_estimated_from_power": false,
+      "source": "https://aquaterra.pro/catalog/nasosy-i-nasosnye-stantsii/konsolnye-centrobezhnye-nasosy/nasos-v-pump-ea125-50-ci-br85-ss-gp/",
+      "wheel_type": "",
+      "curves_by_rpm": {},
+      "operating_zone": [],
+      "min_flow_q": 0.0,
+      "approximation": {
+        "design_q": 1,
+        "design_h": 1,
+        "base_rpm": 1450,
+        "rpm_values": [
+          1450
+        ],
+        "shutoff_head": 1.3,
+        "curve_q_max": 1,
+        "bep_q": 0.0,
+        "bep_eff": 75,
+        "npshr_base": 2,
+        "npshr_at_design": 7
+      },
+      "chart": {
+        "style": "simple",
+        "x_max": 100,
+        "h_max": 20,
+        "npshr_max": 15
+      }
+    },
+    {
+      "id": "aquaterra-64",
+      "model": "V-Pump EA150-40-CI-BR85-SS-GP",
+      "size": "EA150-40-CI-BR85-SS-GP",
+      "article": "",
+      "type": "Clear liquids",
+      "curve": "Расчётная",
+      "rpm": 1450,
+      "rpm_estimated": true,
+      "dia": null,
+      "flange": "",
+      "motor": "Не указано",
+      "brand": "V-Pump",
+      "dn_in": null,
+      "power_max": null,
+      "in_stock": true,
+      "q_min": 0.0,
+      "q_max": 0.0,
+      "h_min": 0.0,
+      "h_max": 0.0,
+      "selectable": false,
+      "estimated": true,
+      "head_estimated_from_power": false,
+      "source": "https://aquaterra.pro/catalog/nasosy-i-nasosnye-stantsii/konsolnye-centrobezhnye-nasosy/nasos-v-pump-ea150-40-ci-br85-ss-gp/",
+      "wheel_type": "",
+      "curves_by_rpm": {},
+      "operating_zone": [],
+      "min_flow_q": 0.0,
+      "approximation": {
+        "design_q": 1,
+        "design_h": 1,
+        "base_rpm": 1450,
+        "rpm_values": [
+          1450
+        ],
+        "shutoff_head": 1.3,
+        "curve_q_max": 1,
+        "bep_q": 0.0,
+        "bep_eff": 75,
+        "npshr_base": 2,
+        "npshr_at_design": 7
+      },
+      "chart": {
+        "style": "simple",
+        "x_max": 100,
+        "h_max": 20,
+        "npshr_max": 15
+      }
+    },
+    {
+      "id": "aquaterra-65",
+      "model": "V-Pump EA150/50 CI-BR-SS-GP",
+      "size": "EA150/50 CI-BR-SS-GP",
+      "article": "",
+      "type": "Clear liquids",
+      "curve": "Расчётная",
+      "rpm": 1450,
+      "rpm_estimated": true,
+      "dia": null,
+      "flange": "",
+      "motor": "Не указано",
+      "brand": "V-Pump",
+      "dn_in": null,
+      "power_max": null,
+      "in_stock": true,
+      "q_min": 0.0,
+      "q_max": 0.0,
+      "h_min": 0.0,
+      "h_max": 0.0,
+      "selectable": false,
+      "estimated": true,
+      "head_estimated_from_power": false,
+      "source": "https://aquaterra.pro/catalog/nasosy-i-nasosnye-stantsii/konsolnye-centrobezhnye-nasosy/nasos-v-pump-ea150-50-ci-br-ss-gp/",
+      "wheel_type": "",
+      "curves_by_rpm": {},
+      "operating_zone": [],
+      "min_flow_q": 0.0,
+      "approximation": {
+        "design_q": 1,
+        "design_h": 1,
+        "base_rpm": 1450,
+        "rpm_values": [
+          1450
+        ],
+        "shutoff_head": 1.3,
+        "curve_q_max": 1,
+        "bep_q": 0.0,
+        "bep_eff": 75,
+        "npshr_base": 2,
+        "npshr_at_design": 7
+      },
+      "chart": {
+        "style": "simple",
+        "x_max": 100,
+        "h_max": 20,
+        "npshr_max": 15
+      }
+    },
+    {
+      "id": "aquaterra-66",
+      "model": "V-Pump EA150/50 CI-BR85-SS-GP",
+      "size": "EA150/50 CI-BR85-SS-GP",
+      "article": "",
+      "type": "Clear liquids",
+      "curve": "Расчётная",
+      "rpm": 1450,
+      "rpm_estimated": true,
+      "dia": null,
+      "flange": "200х150",
+      "motor": "75 kW",
+      "brand": "V-Pump",
+      "dn_in": 200.0,
+      "power_max": 75.0,
+      "in_stock": false,
+      "q_min": 275.0,
+      "q_max": 500.0,
+      "h_min": 35.09,
+      "h_max": 47.38,
+      "selectable": true,
+      "estimated": true,
+      "head_estimated_from_power": true,
+      "source": "https://aquaterra.pro/catalog/nasosy-i-nasosnye-stantsii/konsolnye-centrobezhnye-nasosy/nasos-v-pump-ea150-50-ci-br85-ss-gp/",
+      "wheel_type": "Одноступенчатый",
+      "curves_by_rpm": {},
+      "operating_zone": [
+        [
+          275.0,
+          35.09
+        ],
+        [
+          500.0,
+          35.09
+        ],
+        [
+          500.0,
+          47.38
+        ],
+        [
+          275.0,
+          47.38
+        ]
+      ],
+      "min_flow_q": 275.0,
+      "approximation": {
+        "design_q": 500.0,
+        "design_h": 35.09,
+        "base_rpm": 1450,
+        "rpm_values": [
+          1450
+        ],
+        "shutoff_head": 52.71,
+        "curve_q_max": 575.0,
+        "bep_q": 387.5,
+        "bep_eff": 75,
+        "npshr_base": 2,
+        "npshr_at_design": 7
+      },
+      "chart": {
+        "style": "simple",
+        "x_max": 600,
+        "h_max": 60,
+        "npshr_max": 15
+      }
+    },
+    {
+      "id": "aquaterra-67",
+      "model": "V-Pump EA200/50 CI-BR85-SS-GP",
+      "size": "EA200/50 CI-BR85-SS-GP",
+      "article": "",
+      "type": "Clear liquids",
+      "curve": "Расчётная",
+      "rpm": 1450,
+      "rpm_estimated": true,
+      "dia": null,
+      "flange": "",
+      "motor": "Не указано",
+      "brand": "V-Pump",
+      "dn_in": null,
+      "power_max": null,
+      "in_stock": true,
+      "q_min": 0.0,
+      "q_max": 0.0,
+      "h_min": 0.0,
+      "h_max": 0.0,
+      "selectable": false,
+      "estimated": true,
+      "head_estimated_from_power": false,
+      "source": "https://aquaterra.pro/catalog/nasosy-i-nasosnye-stantsii/konsolnye-centrobezhnye-nasosy/nasos-v-pump-ea200-50-ci-br85-ss-gp/",
+      "wheel_type": "",
+      "curves_by_rpm": {},
+      "operating_zone": [],
+      "min_flow_q": 0.0,
+      "approximation": {
+        "design_q": 1,
+        "design_h": 1,
+        "base_rpm": 1450,
+        "rpm_values": [
+          1450
+        ],
+        "shutoff_head": 1.3,
+        "curve_q_max": 1,
+        "bep_q": 0.0,
+        "bep_eff": 75,
+        "npshr_base": 2,
+        "npshr_at_design": 7
+      },
+      "chart": {
+        "style": "simple",
+        "x_max": 100,
+        "h_max": 20,
+        "npshr_max": 15
+      }
+    },
+    {
+      "id": "aquaterra-68",
+      "model": "V-Pump EA200/50 CI-BR85-SS-MS",
+      "size": "EA200/50 CI-BR85-SS-MS",
+      "article": "",
+      "type": "Clear liquids",
+      "curve": "Расчётная",
+      "rpm": 1450,
+      "rpm_estimated": true,
+      "dia": null,
+      "flange": "",
+      "motor": "Не указано",
+      "brand": "V-Pump",
+      "dn_in": null,
+      "power_max": null,
+      "in_stock": false,
+      "q_min": 0.0,
+      "q_max": 0.0,
+      "h_min": 0.0,
+      "h_max": 0.0,
+      "selectable": false,
+      "estimated": true,
+      "head_estimated_from_power": false,
+      "source": "https://aquaterra.pro/catalog/nasosy-i-nasosnye-stantsii/konsolnye-centrobezhnye-nasosy/nasos-v-pump-ea200-50-ci-br85-ss-ms/",
+      "wheel_type": "",
+      "curves_by_rpm": {},
+      "operating_zone": [],
+      "min_flow_q": 0.0,
+      "approximation": {
+        "design_q": 1,
+        "design_h": 1,
+        "base_rpm": 1450,
+        "rpm_values": [
+          1450
+        ],
+        "shutoff_head": 1.3,
+        "curve_q_max": 1,
+        "bep_q": 0.0,
+        "bep_eff": 75,
+        "npshr_base": 2,
+        "npshr_at_design": 7
+      },
+      "chart": {
+        "style": "simple",
+        "x_max": 100,
+        "h_max": 20,
+        "npshr_max": 15
+      }
+    },
+    {
+      "id": "aquaterra-69",
+      "model": "V-Pump EH125-100-315 CI-BR-SS-GP",
+      "size": "EH125-100-315 CI-BR-SS-GP",
+      "article": "",
+      "type": "Clear liquids",
+      "curve": "Расчётная",
+      "rpm": 1450,
+      "rpm_estimated": true,
+      "dia": null,
+      "flange": "125х100",
+      "motor": "55 kW",
+      "brand": "V-Pump",
+      "dn_in": 125.0,
+      "power_max": 55.0,
+      "in_stock": false,
+      "q_min": 97.0,
+      "q_max": 344.0,
+      "h_min": 37.41,
+      "h_max": 50.5,
+      "selectable": true,
+      "estimated": true,
+      "head_estimated_from_power": true,
+      "source": "https://aquaterra.pro/catalog/nasosy-i-nasosnye-stantsii/konsolnye-centrobezhnye-nasosy/nasos-v-pump-eh125-100-315-ci-br-ss-gp/",
+      "wheel_type": "Одноступенчатый",
+      "curves_by_rpm": {},
+      "operating_zone": [
+        [
+          97.0,
+          37.41
+        ],
+        [
+          344.0,
+          37.41
+        ],
+        [
+          344.0,
+          50.5
+        ],
+        [
+          97.0,
+          50.5
+        ]
+      ],
+      "min_flow_q": 97.0,
+      "approximation": {
+        "design_q": 344.0,
+        "design_h": 37.41,
+        "base_rpm": 1450,
+        "rpm_values": [
+          1450
+        ],
+        "shutoff_head": 51.63,
+        "curve_q_max": 395.6,
+        "bep_q": 220.5,
+        "bep_eff": 75,
+        "npshr_base": 2,
+        "npshr_at_design": 7
+      },
+      "chart": {
+        "style": "simple",
+        "x_max": 500,
+        "h_max": 60,
+        "npshr_max": 15
+      }
+    },
+    {
+      "id": "aquaterra-70",
+      "model": "V-Pump EH125-80-250 CI-BR-SS-GP",
+      "size": "EH125-80-250 CI-BR-SS-GP",
+      "article": "",
+      "type": "Clear liquids",
+      "curve": "Расчётная",
+      "rpm": 2900,
+      "rpm_estimated": true,
+      "dia": null,
+      "flange": "125х80",
+      "motor": "37 kW",
+      "brand": "V-Pump",
+      "dn_in": 125.0,
+      "power_max": 37.0,
+      "in_stock": false,
+      "q_min": 61.0,
+      "q_max": 230.0,
+      "h_min": 37.64,
+      "h_max": 50.81,
+      "selectable": true,
+      "estimated": true,
+      "head_estimated_from_power": true,
+      "source": "https://aquaterra.pro/catalog/nasosy-i-nasosnye-stantsii/konsolnye-centrobezhnye-nasosy/nasos-v-pump-eh125-80-250-ci-br-ss-gp/",
+      "wheel_type": "Одноступенчатый",
+      "curves_by_rpm": {},
+      "operating_zone": [
+        [
+          61.0,
+          37.64
+        ],
+        [
+          230.0,
+          37.64
+        ],
+        [
+          230.0,
+          50.81
+        ],
+        [
+          61.0,
+          50.81
+        ]
+      ],
+      "min_flow_q": 61.0,
+      "approximation": {
+        "design_q": 230.0,
+        "design_h": 37.64,
+        "base_rpm": 2900,
+        "rpm_values": [
+          2900
+        ],
+        "shutoff_head": 51.81,
+        "curve_q_max": 264.5,
+        "bep_q": 145.5,
+        "bep_eff": 75,
+        "npshr_base": 2,
+        "npshr_at_design": 7
+      },
+      "chart": {
+        "style": "simple",
+        "x_max": 300,
+        "h_max": 60,
+        "npshr_max": 15
+      }
+    },
+    {
+      "id": "aquaterra-71",
+      "model": "V-Pump EH125-80-250-CI-BR85-SS-MS",
+      "size": "EH125-80-250-CI-BR85-SS-MS",
+      "article": "",
+      "type": "Clear liquids",
+      "curve": "Расчётная",
+      "rpm": 1450,
+      "rpm_estimated": true,
+      "dia": null,
+      "flange": "",
+      "motor": "Не указано",
+      "brand": "V-Pump",
+      "dn_in": null,
+      "power_max": null,
+      "in_stock": true,
+      "q_min": 0.0,
+      "q_max": 0.0,
+      "h_min": 0.0,
+      "h_max": 0.0,
+      "selectable": false,
+      "estimated": true,
+      "head_estimated_from_power": false,
+      "source": "https://aquaterra.pro/catalog/nasosy-i-nasosnye-stantsii/konsolnye-centrobezhnye-nasosy/nasos-v-pump-eh125-80-250-ci-br85-ss-ms/",
+      "wheel_type": "",
+      "curves_by_rpm": {},
+      "operating_zone": [],
+      "min_flow_q": 0.0,
+      "approximation": {
+        "design_q": 1,
+        "design_h": 1,
+        "base_rpm": 1450,
+        "rpm_values": [
+          1450
+        ],
+        "shutoff_head": 1.3,
+        "curve_q_max": 1,
+        "bep_q": 0.0,
+        "bep_eff": 75,
+        "npshr_base": 2,
+        "npshr_at_design": 7
+      },
+      "chart": {
+        "style": "simple",
+        "x_max": 100,
+        "h_max": 20,
+        "npshr_max": 15
+      }
+    },
+    {
+      "id": "aquaterra-72",
+      "model": "V-Pump EH150-125-315 CI-BR85-SS-GP",
+      "size": "EH150-125-315 CI-BR85-SS-GP",
+      "article": "",
+      "type": "Clear liquids",
+      "curve": "Расчётная",
+      "rpm": 1450,
+      "rpm_estimated": true,
+      "dia": null,
+      "flange": "",
+      "motor": "Не указано",
+      "brand": "V-Pump",
+      "dn_in": null,
+      "power_max": null,
+      "in_stock": true,
+      "q_min": 0.0,
+      "q_max": 0.0,
+      "h_min": 0.0,
+      "h_max": 0.0,
+      "selectable": false,
+      "estimated": true,
+      "head_estimated_from_power": false,
+      "source": "https://aquaterra.pro/catalog/nasosy-i-nasosnye-stantsii/konsolnye-centrobezhnye-nasosy/nasos-v-pump-eh150-125-315-ci-br85-ss-gp/",
+      "wheel_type": "",
+      "curves_by_rpm": {},
+      "operating_zone": [],
+      "min_flow_q": 0.0,
+      "approximation": {
+        "design_q": 1,
+        "design_h": 1,
+        "base_rpm": 1450,
+        "rpm_values": [
+          1450
+        ],
+        "shutoff_head": 1.3,
+        "curve_q_max": 1,
+        "bep_q": 0.0,
+        "bep_eff": 75,
+        "npshr_base": 2,
+        "npshr_at_design": 7
+      },
+      "chart": {
+        "style": "simple",
+        "x_max": 100,
+        "h_max": 20,
+        "npshr_max": 15
+      }
+    },
+    {
+      "id": "aquaterra-73",
+      "model": "V-Pump EH150-125-400 CI-BR-SS-GP",
+      "size": "EH150-125-400 CI-BR-SS-GP",
+      "article": "",
+      "type": "Clear liquids",
+      "curve": "Расчётная",
+      "rpm": 1450,
+      "rpm_estimated": true,
+      "dia": null,
+      "flange": "150х125",
+      "motor": "55 kW",
+      "brand": "V-Pump",
+      "dn_in": 150.0,
+      "power_max": 55.0,
+      "in_stock": false,
+      "q_min": 150.0,
+      "q_max": 388.0,
+      "h_min": 33.16,
+      "h_max": 44.77,
+      "selectable": true,
+      "estimated": true,
+      "head_estimated_from_power": true,
+      "source": "https://aquaterra.pro/catalog/nasosy-i-nasosnye-stantsii/konsolnye-centrobezhnye-nasosy/nasos-v-pump-eh150-125-400-ci-br-ss-gp/",
+      "wheel_type": "Одноступенчатый",
+      "curves_by_rpm": {},
+      "operating_zone": [
+        [
+          150.0,
+          33.16
+        ],
+        [
+          388.0,
+          33.16
+        ],
+        [
+          388.0,
+          44.77
+        ],
+        [
+          150.0,
+          44.77
+        ]
+      ],
+      "min_flow_q": 150.0,
+      "approximation": {
+        "design_q": 388.0,
+        "design_h": 33.16,
+        "base_rpm": 1450,
+        "rpm_values": [
+          1450
+        ],
+        "shutoff_head": 46.81,
+        "curve_q_max": 446.2,
+        "bep_q": 269.0,
+        "bep_eff": 75,
+        "npshr_base": 2,
+        "npshr_at_design": 7
+      },
+      "chart": {
+        "style": "simple",
+        "x_max": 500,
+        "h_max": 60,
+        "npshr_max": 15
+      }
+    },
+    {
+      "id": "aquaterra-74",
+      "model": "V-Pump EH150-125-400 CI-BR85-SS-GP",
+      "size": "EH150-125-400 CI-BR85-SS-GP",
+      "article": "",
+      "type": "Clear liquids",
+      "curve": "Расчётная",
+      "rpm": 1450,
+      "rpm_estimated": true,
+      "dia": null,
+      "flange": "",
+      "motor": "Не указано",
+      "brand": "V-Pump",
+      "dn_in": null,
+      "power_max": null,
+      "in_stock": true,
+      "q_min": 0.0,
+      "q_max": 0.0,
+      "h_min": 0.0,
+      "h_max": 0.0,
+      "selectable": false,
+      "estimated": true,
+      "head_estimated_from_power": false,
+      "source": "https://aquaterra.pro/catalog/nasosy-i-nasosnye-stantsii/konsolnye-centrobezhnye-nasosy/nasos-v-pump-eh150-125-400-ci-br85-ss-gp/",
+      "wheel_type": "",
+      "curves_by_rpm": {},
+      "operating_zone": [],
+      "min_flow_q": 0.0,
+      "approximation": {
+        "design_q": 1,
+        "design_h": 1,
+        "base_rpm": 1450,
+        "rpm_values": [
+          1450
+        ],
+        "shutoff_head": 1.3,
+        "curve_q_max": 1,
+        "bep_q": 0.0,
+        "bep_eff": 75,
+        "npshr_base": 2,
+        "npshr_at_design": 7
+      },
+      "chart": {
+        "style": "simple",
+        "x_max": 100,
+        "h_max": 20,
+        "npshr_max": 15
+      }
+    },
+    {
+      "id": "aquaterra-75",
+      "model": "V-Pump EH150-125-400-3/11.5HN CI-BR85-SS-GP",
+      "size": "EH150-125-400-3/11.5HN CI-BR85-SS-GP",
+      "article": "",
+      "type": "Clear liquids",
+      "curve": "Расчётная",
+      "rpm": 1450,
+      "rpm_estimated": true,
+      "dia": null,
+      "flange": "",
+      "motor": "Не указано",
+      "brand": "V-Pump",
+      "dn_in": null,
+      "power_max": null,
+      "in_stock": true,
+      "q_min": 0.0,
+      "q_max": 0.0,
+      "h_min": 0.0,
+      "h_max": 0.0,
+      "selectable": false,
+      "estimated": true,
+      "head_estimated_from_power": false,
+      "source": "https://aquaterra.pro/catalog/nasosy-i-nasosnye-stantsii/konsolnye-centrobezhnye-nasosy/nasos-v-pump-eh150-125-400-3-11-5hn-ci-br85-ss-gp/",
+      "wheel_type": "",
+      "curves_by_rpm": {},
+      "operating_zone": [],
+      "min_flow_q": 0.0,
+      "approximation": {
+        "design_q": 1,
+        "design_h": 1,
+        "base_rpm": 1450,
+        "rpm_values": [
+          1450
+        ],
+        "shutoff_head": 1.3,
+        "curve_q_max": 1,
+        "bep_q": 0.0,
+        "bep_eff": 75,
+        "npshr_base": 2,
+        "npshr_at_design": 7
+      },
+      "chart": {
+        "style": "simple",
+        "x_max": 100,
+        "h_max": 20,
+        "npshr_max": 15
+      }
+    },
+    {
+      "id": "aquaterra-76",
+      "model": "V-Pump EH150-125-500 CI-BR85-SS-GP",
+      "size": "EH150-125-500 CI-BR85-SS-GP",
+      "article": "",
+      "type": "Clear liquids",
+      "curve": "Расчётная",
+      "rpm": 1450,
+      "rpm_estimated": true,
+      "dia": null,
+      "flange": "",
+      "motor": "Не указано",
+      "brand": "V-Pump",
+      "dn_in": null,
+      "power_max": null,
+      "in_stock": true,
+      "q_min": 0.0,
+      "q_max": 0.0,
+      "h_min": 0.0,
+      "h_max": 0.0,
+      "selectable": false,
+      "estimated": true,
+      "head_estimated_from_power": false,
+      "source": "https://aquaterra.pro/catalog/nasosy-i-nasosnye-stantsii/konsolnye-centrobezhnye-nasosy/nasos-v-pump-eh150-125-500-ci-br85-ss-gp/",
+      "wheel_type": "",
+      "curves_by_rpm": {},
+      "operating_zone": [],
+      "min_flow_q": 0.0,
+      "approximation": {
+        "design_q": 1,
+        "design_h": 1,
+        "base_rpm": 1450,
+        "rpm_values": [
+          1450
+        ],
+        "shutoff_head": 1.3,
+        "curve_q_max": 1,
+        "bep_q": 0.0,
+        "bep_eff": 75,
+        "npshr_base": 2,
+        "npshr_at_design": 7
+      },
+      "chart": {
+        "style": "simple",
+        "x_max": 100,
+        "h_max": 20,
+        "npshr_max": 15
+      }
+    },
+    {
+      "id": "aquaterra-77",
+      "model": "V-Pump EH150-125-500-3/11.5CI-BR85-SS-GP",
+      "size": "EH150-125-500-3/11.5CI-BR85-SS-GP",
+      "article": "",
+      "type": "Clear liquids",
+      "curve": "Расчётная",
+      "rpm": 1450,
+      "rpm_estimated": true,
+      "dia": null,
+      "flange": "",
+      "motor": "Не указано",
+      "brand": "V-Pump",
+      "dn_in": null,
+      "power_max": null,
+      "in_stock": true,
+      "q_min": 0.0,
+      "q_max": 0.0,
+      "h_min": 0.0,
+      "h_max": 0.0,
+      "selectable": false,
+      "estimated": true,
+      "head_estimated_from_power": false,
+      "source": "https://aquaterra.pro/catalog/nasosy-i-nasosnye-stantsii/konsolnye-centrobezhnye-nasosy/nasos-v-pump-eh150-125-500-3-11-5ci-br85-ss-gp/",
+      "wheel_type": "",
+      "curves_by_rpm": {},
+      "operating_zone": [],
+      "min_flow_q": 0.0,
+      "approximation": {
+        "design_q": 1,
+        "design_h": 1,
+        "base_rpm": 1450,
+        "rpm_values": [
+          1450
+        ],
+        "shutoff_head": 1.3,
+        "curve_q_max": 1,
+        "bep_q": 0.0,
+        "bep_eff": 75,
+        "npshr_base": 2,
+        "npshr_at_design": 7
+      },
+      "chart": {
+        "style": "simple",
+        "x_max": 100,
+        "h_max": 20,
+        "npshr_max": 15
+      }
+    },
+    {
+      "id": "aquaterra-78",
+      "model": "V-Pump EH200-150-400 CI-BR-SS-GP",
+      "size": "EH200-150-400 CI-BR-SS-GP",
+      "article": "",
+      "type": "Clear liquids",
+      "curve": "Расчётная",
+      "rpm": 1450,
+      "rpm_estimated": true,
+      "dia": null,
+      "flange": "200х150",
+      "motor": "55 kW",
+      "brand": "V-Pump",
+      "dn_in": 200.0,
+      "power_max": 55.0,
+      "in_stock": true,
+      "q_min": 276.0,
+      "q_max": 500.0,
+      "h_min": 25.74,
+      "h_max": 34.74,
+      "selectable": true,
+      "estimated": true,
+      "head_estimated_from_power": true,
+      "source": "https://aquaterra.pro/catalog/nasosy-i-nasosnye-stantsii/konsolnye-centrobezhnye-nasosy/nasos-v-pump-eh200-150-400-ci-br-ss-gp/",
+      "wheel_type": "Одноступенчатый",
+      "curves_by_rpm": {},
+      "operating_zone": [
+        [
+          276.0,
+          25.74
+        ],
+        [
+          500.0,
+          25.74
+        ],
+        [
+          500.0,
+          34.74
+        ],
+        [
+          276.0,
+          34.74
+        ]
+      ],
+      "min_flow_q": 276.0,
+      "approximation": {
+        "design_q": 500.0,
+        "design_h": 25.74,
+        "base_rpm": 1450,
+        "rpm_values": [
+          1450
+        ],
+        "shutoff_head": 38.68,
+        "curve_q_max": 575.0,
+        "bep_q": 388.0,
+        "bep_eff": 75,
+        "npshr_base": 2,
+        "npshr_at_design": 7
+      },
+      "chart": {
+        "style": "simple",
+        "x_max": 600,
+        "h_max": 60,
+        "npshr_max": 15
+      }
+    },
+    {
+      "id": "aquaterra-79",
+      "model": "V-Pump EH200-150-400-3/11.5CI-BR85-SS-GP",
+      "size": "EH200-150-400-3/11.5CI-BR85-SS-GP",
+      "article": "",
+      "type": "Clear liquids",
+      "curve": "Расчётная",
+      "rpm": 1450,
+      "rpm_estimated": true,
+      "dia": null,
+      "flange": "",
+      "motor": "Не указано",
+      "brand": "V-Pump",
+      "dn_in": null,
+      "power_max": null,
+      "in_stock": true,
+      "q_min": 0.0,
+      "q_max": 0.0,
+      "h_min": 0.0,
+      "h_max": 0.0,
+      "selectable": false,
+      "estimated": true,
+      "head_estimated_from_power": false,
+      "source": "https://aquaterra.pro/catalog/nasosy-i-nasosnye-stantsii/konsolnye-centrobezhnye-nasosy/nasos-v-pump-eh200-150-400-3-11-5ci-br85-ss-gp/",
+      "wheel_type": "",
+      "curves_by_rpm": {},
+      "operating_zone": [],
+      "min_flow_q": 0.0,
+      "approximation": {
+        "design_q": 1,
+        "design_h": 1,
+        "base_rpm": 1450,
+        "rpm_values": [
+          1450
+        ],
+        "shutoff_head": 1.3,
+        "curve_q_max": 1,
+        "bep_q": 0.0,
+        "bep_eff": 75,
+        "npshr_base": 2,
+        "npshr_at_design": 7
+      },
+      "chart": {
+        "style": "simple",
+        "x_max": 100,
+        "h_max": 20,
+        "npshr_max": 15
+      }
+    },
+    {
+      "id": "aquaterra-80",
+      "model": "V-Pump EH200-150-500 CI-BR-SS-GP",
+      "size": "EH200-150-500 CI-BR-SS-GP",
+      "article": "",
+      "type": "Clear liquids",
+      "curve": "Расчётная",
+      "rpm": 1450,
+      "rpm_estimated": true,
+      "dia": null,
+      "flange": "200х150",
+      "motor": "90 kW",
+      "brand": "V-Pump",
+      "dn_in": 200.0,
+      "power_max": 90.0,
+      "in_stock": false,
+      "q_min": 275.0,
+      "q_max": 500.0,
+      "h_min": 42.11,
+      "h_max": 56.85,
+      "selectable": true,
+      "estimated": true,
+      "head_estimated_from_power": true,
+      "source": "https://aquaterra.pro/catalog/nasosy-i-nasosnye-stantsii/konsolnye-centrobezhnye-nasosy/nasos-v-pump-eh200-150-500-ci-br-ss-gp/",
+      "wheel_type": "Одноступенчатый",
+      "curves_by_rpm": {},
+      "operating_zone": [
+        [
+          275.0,
+          42.11
+        ],
+        [
+          500.0,
+          42.11
+        ],
+        [
+          500.0,
+          56.85
+        ],
+        [
+          275.0,
+          56.85
+        ]
+      ],
+      "min_flow_q": 275.0,
+      "approximation": {
+        "design_q": 500.0,
+        "design_h": 42.11,
+        "base_rpm": 1450,
+        "rpm_values": [
+          1450
+        ],
+        "shutoff_head": 63.24,
+        "curve_q_max": 575.0,
+        "bep_q": 387.5,
+        "bep_eff": 75,
+        "npshr_base": 2,
+        "npshr_at_design": 7
+      },
+      "chart": {
+        "style": "simple",
+        "x_max": 600,
+        "h_max": 80,
+        "npshr_max": 15
+      }
+    },
+    {
+      "id": "aquaterra-81",
+      "model": "V-Pump EH200-150-500 CI-BR85-SS-MS",
+      "size": "EH200-150-500 CI-BR85-SS-MS",
+      "article": "",
+      "type": "Clear liquids",
+      "curve": "Расчётная",
+      "rpm": 1450,
+      "rpm_estimated": true,
+      "dia": null,
+      "flange": "",
+      "motor": "Не указано",
+      "brand": "V-Pump",
+      "dn_in": null,
+      "power_max": null,
+      "in_stock": true,
+      "q_min": 0.0,
+      "q_max": 0.0,
+      "h_min": 0.0,
+      "h_max": 0.0,
+      "selectable": false,
+      "estimated": true,
+      "head_estimated_from_power": false,
+      "source": "https://aquaterra.pro/catalog/nasosy-i-nasosnye-stantsii/konsolnye-centrobezhnye-nasosy/nasos-v-pump-eh200-150-500-ci-br85-ss-ms/",
+      "wheel_type": "",
+      "curves_by_rpm": {},
+      "operating_zone": [],
+      "min_flow_q": 0.0,
+      "approximation": {
+        "design_q": 1,
+        "design_h": 1,
+        "base_rpm": 1450,
+        "rpm_values": [
+          1450
+        ],
+        "shutoff_head": 1.3,
+        "curve_q_max": 1,
+        "bep_q": 0.0,
+        "bep_eff": 75,
+        "npshr_base": 2,
+        "npshr_at_design": 7
+      },
+      "chart": {
+        "style": "simple",
+        "x_max": 100,
+        "h_max": 20,
+        "npshr_max": 15
+      }
+    },
+    {
+      "id": "aquaterra-82",
+      "model": "V-Pump EH250-200-315CI-BR85-SS-GP",
+      "size": "EH250-200-315CI-BR85-SS-GP",
+      "article": "",
+      "type": "Clear liquids",
+      "curve": "Расчётная",
+      "rpm": 1450,
+      "rpm_estimated": true,
+      "dia": null,
+      "flange": "250х200",
+      "motor": "55 kW",
+      "brand": "V-Pump",
+      "dn_in": 250.0,
+      "power_max": 55.0,
+      "in_stock": false,
+      "q_min": 328.0,
+      "q_max": 780.0,
+      "h_min": 16.5,
+      "h_max": 22.27,
+      "selectable": true,
+      "estimated": true,
+      "head_estimated_from_power": true,
+      "source": "https://aquaterra.pro/catalog/nasosy-i-nasosnye-stantsii/konsolnye-centrobezhnye-nasosy/nasos-v-pump-eh250-200-315ci-br85-ss-gp/",
+      "wheel_type": "Одноступенчатый",
+      "curves_by_rpm": {},
+      "operating_zone": [
+        [
+          328.0,
+          16.5
+        ],
+        [
+          780.0,
+          16.5
+        ],
+        [
+          780.0,
+          22.27
+        ],
+        [
+          328.0,
+          22.27
+        ]
+      ],
+      "min_flow_q": 328.0,
+      "approximation": {
+        "design_q": 780.0,
+        "design_h": 16.5,
+        "base_rpm": 1450,
+        "rpm_values": [
+          1450
+        ],
+        "shutoff_head": 23.51,
+        "curve_q_max": 897.0,
+        "bep_q": 554.0,
+        "bep_eff": 75,
+        "npshr_base": 2,
+        "npshr_at_design": 7
+      },
+      "chart": {
+        "style": "simple",
+        "x_max": 1000,
+        "h_max": 40,
+        "npshr_max": 15
+      }
+    },
+    {
+      "id": "aquaterra-83",
+      "model": "V-Pump EJ150-250CI-CI-SS-MS",
+      "size": "EJ150-250CI-CI-SS-MS",
+      "article": "",
+      "type": "Clear liquids",
+      "curve": "Расчётная",
+      "rpm": 2900,
+      "rpm_estimated": true,
+      "dia": null,
+      "flange": "150х150",
+      "motor": "18 kW",
+      "brand": "V-Pump",
+      "dn_in": 150.0,
+      "power_max": 18.0,
+      "in_stock": true,
+      "q_min": 50.0,
+      "q_max": 300.0,
+      "h_min": 14.04,
+      "h_max": 18.95,
+      "selectable": true,
+      "estimated": true,
+      "head_estimated_from_power": true,
+      "source": "https://aquaterra.pro/catalog/nasosy-i-nasosnye-stantsii/konsolnye-centrobezhnye-nasosy/nasos-v-pump-ej150-250ci-ci-ss-ms/",
+      "wheel_type": "Одноступенчатый",
+      "curves_by_rpm": {},
+      "operating_zone": [
+        [
+          50.0,
+          14.04
+        ],
+        [
+          300.0,
+          14.04
+        ],
+        [
+          300.0,
+          18.95
+        ],
+        [
+          50.0,
+          18.95
+        ]
+      ],
+      "min_flow_q": 50.0,
+      "approximation": {
+        "design_q": 300.0,
+        "design_h": 14.04,
+        "base_rpm": 2900,
+        "rpm_values": [
+          2900
+        ],
+        "shutoff_head": 19.09,
+        "curve_q_max": 345.0,
+        "bep_q": 175.0,
+        "bep_eff": 75,
+        "npshr_base": 2,
+        "npshr_at_design": 7
+      },
+      "chart": {
+        "style": "simple",
+        "x_max": 400,
+        "h_max": 40,
+        "npshr_max": 15
+      }
+    },
+    {
+      "id": "aquaterra-84",
+      "model": "V-Pump EJ150-400CI-CI-SS-MS",
+      "size": "EJ150-400CI-CI-SS-MS",
+      "article": "",
+      "type": "Clear liquids",
+      "curve": "Расчётная",
+      "rpm": 1450,
+      "rpm_estimated": true,
+      "dia": null,
+      "flange": "150х150",
+      "motor": "37 kW",
+      "brand": "V-Pump",
+      "dn_in": 150.0,
+      "power_max": 37.0,
+      "in_stock": true,
+      "q_min": 100.0,
+      "q_max": 400.0,
+      "h_min": 21.64,
+      "h_max": 29.22,
+      "selectable": true,
+      "estimated": true,
+      "head_estimated_from_power": true,
+      "source": "https://aquaterra.pro/catalog/nasosy-i-nasosnye-stantsii/konsolnye-centrobezhnye-nasosy/nasos-v-pump-ej150-400ci-ci-ss-ms/",
+      "wheel_type": "Одноступенчатый",
+      "curves_by_rpm": {},
+      "operating_zone": [
+        [
+          100.0,
+          21.64
+        ],
+        [
+          400.0,
+          21.64
+        ],
+        [
+          400.0,
+          29.22
+        ],
+        [
+          100.0,
+          29.22
+        ]
+      ],
+      "min_flow_q": 100.0,
+      "approximation": {
+        "design_q": 400.0,
+        "design_h": 21.64,
+        "base_rpm": 1450,
+        "rpm_values": [
+          1450
+        ],
+        "shutoff_head": 29.73,
+        "curve_q_max": 460.0,
+        "bep_q": 250.0,
+        "bep_eff": 75,
+        "npshr_base": 2,
+        "npshr_at_design": 7
+      },
+      "chart": {
+        "style": "simple",
+        "x_max": 500,
+        "h_max": 40,
+        "npshr_max": 15
+      }
+    }
+  ]
+}

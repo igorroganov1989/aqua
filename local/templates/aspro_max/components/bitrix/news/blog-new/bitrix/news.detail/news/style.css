@@ -1,0 +1,331 @@
+.post-detail .h2, .post-detail h2 {
+    margin: 0 0 1rem
+}
+
+.post-detail .row-xs-full {
+    margin: 0 -2rem
+}
+
+.post-detail .image-block {
+    margin-bottom: 1rem;
+    border-radius: 20px;
+    overflow: hidden
+}
+
+.post-detail .detail_picture {
+    width: 100%;
+    height: auto
+}
+
+.post-detail .content-block {
+    padding: 2rem;
+    border-radius: 20px;
+    background-color: #fff;
+    margin-bottom: 1rem
+}
+
+.post-detail .post-date-row {
+    margin-bottom: 1rem
+}
+
+.post-detail .post-item-date {
+    color: #6c6c6c;
+    font-size: .9rem
+}
+
+.paragraf-item {
+    margin: 2rem 0
+}
+
+.shows-block-cont {
+    display: flex;
+    gap: 1rem;
+    justify-content: start;
+    align-items: center
+}
+
+.post-detail .autor-block-title {
+    font-weight: 600;
+    font-size: .8rem
+}
+
+.post-detail .author-block {
+    display: flex;
+    gap: 1rem;
+    justify-content: start
+}
+
+.post-detail .author-image {
+    width: 48px;
+    height: 48px;
+    border-radius: 50%;
+    object-fit: cover
+}
+
+.post-detail .author-name {
+    font-weight: 600
+}
+
+.post-detail .ya-share2__list li::before {
+    content: unset
+}
+
+.post-indicator {
+    display: flex;
+    align-items: center;
+    gap: .5rem;
+    background-color: #eee;
+    padding: .1rem .5rem;
+    border-radius: .25rem
+}
+
+.post-indicator img {
+    width: 1rem;
+    height: 1rem
+}
+
+.shows-block-mobile {
+    display: flex;
+    gap: .5rem;
+    justify-content: start;
+    align-items: center;
+    font-size: 12px;
+    margin-bottom: 1rem
+}
+
+@media (min-width: 768px) {
+    .shows-block-mobile {
+        display: none
+    }
+}
+
+@media (max-width: 768px) {
+    .shows-block-cont {
+        display: none
+    }
+}
+
+.like-row {
+    display: flex;
+    gap: 2rem;
+    align-items: center
+}
+
+.like-row p {
+    margin-bottom: 0
+}
+
+.like-row .like-btn {
+    display: block;
+    width: 4rem;
+    height: 3rem;
+    cursor: pointer;
+    mask-position: center center;
+    mask-repeat: no-repeat;
+    mask-size: contain;
+    background-color: #000
+}
+
+.like-row .like-btn.like {
+    mask-image: url(images/icon-like.svg)
+}
+
+.like-row .like-btn.dislike {
+    mask-image: url(images/icon-dislike.svg)
+}
+
+.like-row.disabled .like-btn {
+    background-color: #a3a3a3
+}
+
+.like-row .like-btn.active {
+    background-color: #0a8a21
+}
+
+.like-row .like-btn span.cnt {
+    display: none
+}
+
+.like-row .on-liked {
+    display: none
+}
+
+.like-row.disabled .off-liked {
+    display: none
+}
+
+.like-row.disabled .on-liked {
+    display: unset
+}
+
+
+/*galery*/
+.detail-news1 .switch_gallery_wrap {
+    position: absolute;
+    right: 0;
+    top: 0;
+    width: auto;
+}
+
+.detail-news1 .galerys-block {
+    position: relative;
+    margin-bottom: 49px;
+}
+
+.detail-news1 .galerys-block .small-gallery-block .item {
+    position: relative;
+    padding: 66.6666666% 0 0;
+    margin: 16px 0;
+    text-align: center;
+    overflow: hidden;
+    cursor: pointer;
+    transition: opacity 0.3s ease;
+    -moz-transition: opacity 0.3s ease;
+    -ms-transition: opacity 0.3s ease;
+    -o-transition: opacity 0.3s ease;
+    -webkit-transition: opacity 0.3s ease;
+}
+
+.detail-news1 .galerys-block .small-gallery-block .item:hover {
+    opacity: 0.7;
+}
+
+.detail-news1 .galerys-block .small-gallery-block .item > .wrap {
+    position: absolute;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    left: 0;
+}
+
+.detail-news1 .galerys-block .small-gallery-block .item img {
+    display: inline;
+}
+
+.detail-news1 .galerys-block .big-gallery-block .item {
+    text-align: center;
+    padding-bottom: 0;
+}
+
+.detail-news1 .galerys-block .big-gallery-block div a {
+    display: inline-block;
+}
+
+.detail-news1 .galerys-block .big-gallery-block .item img {
+    max-height: 650px;
+}
+
+.detail-news1 .galerys-block .switch_gallery_wrap span.switch_gallery:not(.active) {
+    opacity: 0.35;
+}
+
+.detail-news1 .galerys-block .switch_gallery_wrap span.switch_gallery {
+    cursor: pointer;
+}
+
+.detail-news1 .galerys-block .switch_gallery_wrap span.switch_gallery.big-gallery {
+    margin-right: 10px;
+}
+
+.detail-news1 .galerys-block .switch_gallery_wrap span.separator {
+    margin: 0 15px;
+}
+
+.detail-news1 .galerys-block .big-gallery-block .slides .item img {
+    cursor: zoom-in;
+}
+
+.detail-news1 .galerys-block .small-gallery-block .items .item .wrap {
+    display: flex;
+    align-items: center;
+}
+
+@media (max-width: 767px) {
+    .detail-news1 .galerys-block .owl-carousel .owl-nav {
+        display: none;
+    }
+}
+
+/*.detail-news1 .galerys-block .owl-carousel .owl-stage {
+  display: flex;
+  align-items: center;
+}*/
+
+/*additional gallery*/
+.galerys-block {
+    position: relative;
+}
+
+.galerys-block .owl-carousel.owl-theme.owl-bg-nav .owl-stage-outer {
+    margin-bottom: 15px;
+}
+
+.galerys-block .owl-carousel .owl-stage {
+    display: flex;
+    align-items: center;
+}
+
+.galerys-block .small-gallery-block .item {
+    transition: opacity 0.3s ease;
+}
+
+.galerys-block .item:hover a {
+    cursor: zoom-in;
+}
+
+.galerys-block .small-gallery-block .item:hover {
+    opacity: 0.7;
+}
+
+.big-gallery-block .owl-carousel {
+    max-height: 700px;
+    min-height: 150px;
+}
+
+.galerys-block .owl-nav .disabled {
+    display: none;
+}
+/*end galery*/
+
+/* linked goods in blog detail */
+.post-detail-goods {
+    overflow-x: clip;
+}
+
+.post-detail-goods .ordered-block.goods {
+    width: 100%;
+}
+
+.post-detail-goods .assoc-block.content_linked_goods {
+    position: static;
+}
+
+.post-detail-goods .catalog_block_template {
+    position: relative;
+    overflow: hidden;
+}
+
+.post-detail-goods .catalog_block.owl-carousel {
+    position: relative;
+    width: 100%;
+}
+
+.post-detail-goods .catalog_block.owl-carousel .owl-stage-outer {
+    overflow: hidden;
+}
+
+.post-detail-goods .catalog_block.owl-carousel .owl-nav {
+    left: 0;
+    right: 0;
+    top: calc(50% - 20px);
+}
+
+.post-detail-goods .catalog_block.owl-carousel.visible-nav .owl-nav {
+    left: 0;
+    right: 0;
+}
+
+.post-detail-goods .ajax_load .top_wrapper .catalog_item .footer_button {
+    margin-left: 0;
+    margin-right: 0;
+}
